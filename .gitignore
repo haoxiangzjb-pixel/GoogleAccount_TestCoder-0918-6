@@ -1,23 +1,23 @@
 ```
-# Lua build artifacts and temp files
-*.luac
-.luac
-*.tmp
-*.swp
+# Compiled and build artifacts
+*.class
+*.groovy.class
 
 # Dependencies
-?.rockspec
-?.lua.dSYM/
+.gradle/
+build/
 
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
+# Logs and temp files
 *.log
 *.tmp
+*.swp
 
-# System files
-.DS_Store
-Thumbs.db
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
