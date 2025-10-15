@@ -1,7 +1,6 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Jenkins artifacts
+Jenkinsfile_*
 
 # Logs and temp files
 *.log
@@ -17,158 +16,32 @@ __pycache__/
 .vscode/
 .idea/
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Distribution / packaging
-.Python
-*.so
-.Python
-*.pyc
+# Dependencies
+node_modules/
+venv/
+.venv/
 __pycache__/
-*$py.class
-*$py.py
-*$py.pyc
-*$py.pyo
-*$py.pyd
-*$py.so
-*$py.dll
-*$py.exe
-*$py.out
-*$py.obj
-*$py.a
-*$py.o
-*$py.class
-*$py.jar
-*$py.war
-*$py.ear
-*$py.tar
-*$py.tar.gz
-*$py.tar.bz2
-*$py.tar.xz
-*$py.zip
-*$py.gz
-*$py.bz2
-*$py.xz
-*$py.7z
-*$py.rar
-*$py.zst
-*$py.lz4
-*$py.lzh
-*$py.cab
-*$py.arj
-*$py.rpm
-*$py.deb
-*$py.Z
-*$py.lz
-*$py.lzo
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
+# Compiled files
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
 
 # System files
 .DS_Store
 Thumbs.db
-
-# Testing
-.pytest_cache/
-.mypy_cache/
-.tox/
-.coverage
-htmlcov/
-
-# Distribution / packaging
-dist/
-build/
-*.egg
-*.egg-info/
-.egg-info/
-
-# Virtual environments
-venv/
-.venv/
-env/
-.venv.bak/
-venv.bak/
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.temp
-*.bak
-*.backup
-
-# Environment variables
-.env
-.env.local
-.env.*
-!.env.example
-
-# Coverage reports
-coverage/
-.coverage.*
-
-# Python cache
-__pycache__/
-*.py[cod]
-*$py.class
-
-# Distribution
-dist/
-build/
-*.egg-info/
-
-# Virtual Environment
-venv/
-.venv/
-env/
-
-# IDE
-.vscode/
-.idea/
-
-# Logs
-*.log
-
-# Temp files
-*.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Testing
-.pytest_cache/
-.mypy_cache/
 
 # Coverage
 coverage/
@@ -198,26 +71,4 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Python virtual environments
-venv/
-.venv/
-env/
-.venv.bak/
-venv.bak/
-
-# IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
 ```
