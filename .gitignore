@@ -1,21 +1,4 @@
 ```
-# VBA/Office files
-*.vba
-*.bas
-*.cls
-*.frm
-*.vbp
-*.sln
-*.user
-*.userosscache
-*.suo
-*.vbproj*
-*.cache
-*.log
-*.bak
-*.tmp
-*.~*
-*~
-.DS_Store
-Thumbs.db
+# PowerShell session files
+*.ps1
 ```
