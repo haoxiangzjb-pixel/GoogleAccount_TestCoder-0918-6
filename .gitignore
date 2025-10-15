@@ -1,5 +1,24 @@
 ```
-# SQL query files - assuming this is a data/query project
-# No build artifacts, dependencies, or temp files detected
-# Only source/query files present
+# Compiled and build artifacts
+*.ji
+*.o
+*.obj
+*.out
+
+# Dependencies
+.julia/
+*.julia/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
