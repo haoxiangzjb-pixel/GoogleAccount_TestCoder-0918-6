@@ -1,29 +1,5 @@
-```
-# PHP specific
-*.php~
-*.php.bak
-*.php.swp
+(service-config.yaml is a source/config file, so no ignores needed)
 
-# Dependencies
-vendor/
-composer.lock
+```yaml
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-*.swo
-
-# OS specific
-.DS_Store
-Thumbs.db
 ```
