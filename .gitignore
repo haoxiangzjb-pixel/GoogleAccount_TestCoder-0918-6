@@ -1,11 +1,40 @@
 ```
-# Temporary files
-*.tmp
-tmp.*
+# Gradle
+.gradle/
+build/
+.libs/
+!gradle/wrapper/gradle-wrapper.jar
 
-# XML backup/config files
-*.xml~
+# Kotlin
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar
+*.tar.gz
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# System
+.DS_Store
+Thumbs.db
 
 # Logs
 *.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+*.coverage
 ```
