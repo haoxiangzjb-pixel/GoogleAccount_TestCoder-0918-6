@@ -1,14 +1,16 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
 *.o
 *.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+target/
+Cargo.lock
 
 # Logs and temp files
 *.log
@@ -23,24 +25,10 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Build directories
-dist/
-build/
-*.egg-info/
-
-# Cache directories
-.mypy_cache/
-.pytest_cache/
+# Rust-specific
+**/target/
+Cargo.lock
 ```
