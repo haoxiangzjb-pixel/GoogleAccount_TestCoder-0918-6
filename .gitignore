@@ -1,23 +1,34 @@
 ```
-# Lua build artifacts and temp files
-*.luac
-.luac
-*.tmp
-*.swp
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
 # Dependencies
-?.rockspec
-?.lua.dSYM/
+.Packages/
+.build/
+DerivedData/
 
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
+# Logs and temp files
 *.log
 *.tmp
+*.swp
 
-# System files
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# macOS
 .DS_Store
+
+# Linux
+*~
+
+# Windows
 Thumbs.db
 ```
