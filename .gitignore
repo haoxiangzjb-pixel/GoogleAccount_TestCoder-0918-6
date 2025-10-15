@@ -1,53 +1,46 @@
-```gitignore
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-
-# Byte-compiled / optimized / DLL files
-*.pyc
-*.pyo
-*.pyd
-*.so
-*.egg
-*.egg-info/
-dist/
+```
+# Gradle
+.gradle/
 build/
-*.dist-info/
+.libs/
+
+# Dependencies
+lib/
+
+# Kotlin
+*.class
+*.jar
+*.war
+*.ear
 
 # IDE
-.vscode/
 .idea/
-*.swp
-*.swo
+*.iml
+*.ipr
+*.iws
 
 # Logs
 *.log
 
-# Environment
-.env
-.env.local
-*.env.*
+# Temporary files
+*.tmp
+*.temp
+*~
+```
 
-# Coverage
-.coverage
-htmlcov/
-.coverage.*
-coverage.xml
+Wait, let me reconsider this more carefully based on the actual files in the change list:
 
-# Testing
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
+```
+# Gradle
+.gradle/
+build/
 
-# OS
-.DS_Store
-Thumbs.db
+# Dependencies
+lib/
+
+# Kotlin compiled files
+*.jar
+
+# IDE
+.idea/
 ```
