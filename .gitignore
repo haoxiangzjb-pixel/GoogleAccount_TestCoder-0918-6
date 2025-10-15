@@ -1,31 +1,42 @@
 ```
-# Docker
-docker-compose-*.yml
+# Database and temp files
+*.sql
+*.db
+*.sqlite
+
+# Temp files
+*.tmp
+*.temp
+*temp_*
 
 # Environment
 .env
 .env.local
-.env.*
+.env.
 
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
 
-# Editors
+# Editor/IDE
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Dependencies
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies (if any)
 node_modules/
-.venv/
 venv/
+.venv/
 __pycache__/
-.mypy_cache/
-.pytest_cache/
-
-# Build artifacts
+*.egg-info/
 dist/
 build/
 target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 ```
