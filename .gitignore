@@ -1,29 +1,19 @@
 ```
-# PHP specific
-*.php~
-*.php.bak
-*.php.swp
-
-# Dependencies
-vendor/
-composer.lock
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs and temp files
+# Jenkins artifacts
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
-*.swo
 
-# OS specific
+# System files
 .DS_Store
 Thumbs.db
 ```
