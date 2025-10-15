@@ -1,1 +1,20 @@
-Nothing should be ignored based on the provided file changes. The added file `hello_world.adb` is a source code file that should be tracked in version control.
+```
+# Thrift generated files
+*.thrift.g
+*.thrift.cpp
+*.thrift.h
+*.thrift.js
+*.thrift.py
+*.thrift.rb
+*.thrift.java
+*.thrift.php
+*.thrift.perl
+*.thrift.cocoa
+*.thrift.csharp
+*.thrift.go
+*.thrift.d
+*.thrift.st
+*.thrift.erl
+*.thrift.rs
+*.thrift.ts
+```
