@@ -1,25 +1,5 @@
 ```
-# VBA specific
-*.vba~
-
-# Editor/IDE files
-*.swp
-*.swo
-*.tmp
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
+# Backup and template config files
+app_config_*.toml
+*_template.toml
 ```
