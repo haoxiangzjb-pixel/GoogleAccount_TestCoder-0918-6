@@ -1,5 +1,30 @@
 ```
-# SQL query files - assuming this is a data/query project
-# No build artifacts, dependencies, or temp files detected
-# Only source/query files present
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
+
+# Dependencies
+texmf-var/
+*.sty
+*.cls
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
