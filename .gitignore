@@ -1,29 +1,5 @@
 ```
-# PHP specific
-*.php~
-*.php.bak
-*.php.swp
-
-# Dependencies
-vendor/
-composer.lock
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs and temp files
-*.log
+#Temp files
 *.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-*.swo
-
-# OS specific
-.DS_Store
-Thumbs.db
+tmp.*
 ```
