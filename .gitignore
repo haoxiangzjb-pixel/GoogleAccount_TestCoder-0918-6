@@ -1,5 +1,54 @@
-(service-config.yaml is a source/config file, so no ignores needed)
+```
+# Executables
+fortran_loop
 
-```yaml
+# Compiled files
+*.o
+*.mod
+*.smod
+*.out
+*.exe
+*.dll
+*.so
+*.a
 
+# Build directories
+build/
+dist/
+target/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+
+# System files
+.DS_Store
+Thumbs.db
 ```
