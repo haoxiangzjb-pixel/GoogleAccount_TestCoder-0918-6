@@ -1,5 +1,23 @@
-(date-formatter.pipe.ts is a source file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# Lua build artifacts and temp files
+*.luac
+.luac
+*.tmp
+*.swp
 
-```ts
+# Dependencies
+?.rockspec
+?.lua.dSYM/
 
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
 ```
