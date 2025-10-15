@@ -1,12 +1,5 @@
 ```
-# Executable files
-max_finder
-
-# Output files
-*.txt
-
-# Compiled artifacts
-*.o
-*.obj
-*.out
+# Zig compiler and related artifacts
+zig-*/
 ```
+zig.tar.xz

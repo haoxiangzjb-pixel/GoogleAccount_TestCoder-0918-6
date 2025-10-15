@@ -1,0 +1,4 @@
+Point coordinates:
+x: 3.14
+y: 2.71
+Description: A point in 2D space
