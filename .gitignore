@@ -1,25 +1,4 @@
 ```
-# VBA specific
-*.vba~
-
-# Editor/IDE files
-*.swp
-*.swo
-*.tmp
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
+# Temporary docker-compose files
+docker-compose-*.yml
 ```
