@@ -1,18 +1,15 @@
 ```
-# Database and temp files
-*.sql
-*.db
-*.sqlite
+# Dependencies
+*.deb
 
 # Temp files
 *.tmp
 *.temp
-*temp_*
 
 # Environment
 .env
 .env.local
-.env.
+*.env.*
 
 # Logs
 *.log
@@ -23,20 +20,7 @@
 *.swp
 *.swo
 
-# OS
+# System
 .DS_Store
 Thumbs.db
-
-# Dependencies (if any)
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
 ```
