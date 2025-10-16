@@ -1,4 +1,4 @@
-```
+```julia
 # Julia-specific ignores
 *.ji
 *.jl.cov
@@ -7,15 +7,20 @@
 *.dll
 *.dylib
 
-# Dependencies and build artifacts
+# Dependencies
 .julia/
+*.julia/
+
+# Build artifacts
 build/
 dist/
-*.o
-*.obj
 
-# Editors and IDEs
-.julia_scratch/
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
 .vscode/
 .idea/
 *.swp
@@ -25,13 +30,20 @@ dist/
 *.log
 *.tmp
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage and testing
+# Coverage
 .coverage
 coverage/
 htmlcov/
+
+# OS
+.DS_Store
+Thumbs.db
+```
+
+Wait, I need to reconsider. The added files are just Julia source files (.jl), which should not be ignored. Let me check if there are any build artifacts or dependency directories that would typically be generated in a Julia project.
+
+Actually, looking at the file changes again - only Julia source files were added, no build artifacts, dependency directories, or temporary files. Following rule #6, if the changes contain only source files and no build artifacts, dependencies, or temp files, the output should be empty.
+
+```julia
+
 ```
