@@ -1,22 +1,22 @@
 ```
 # Compiled and build artifacts
-*.ex
-*.beam
-*.app
-*.ez
-*.o
-*.so
-*.a
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
 
 # Dependencies
-deps/
-_build/
-ebin/
-include/
+.venv/
+venv/
+env/
+pip-log.txt
+pip-delete-this-directory.txt
 
 # Logs and temp files
 *.log
-erl_crash.dump
+*.tmp
+*.swp
+*.swo
 
 # Environment
 .env
@@ -26,10 +26,16 @@ erl_crash.dump
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
 
-# Testing
-.coverage
-cover/
+# Django specific
+*.mo
+*.pot
+*.pyc
+__pycache__/
+*.sqlite3
+.DS_Store
 ```
