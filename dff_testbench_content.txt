@@ -1,0 +1,47 @@
+// Тестовая плата для D-триггера
+`timescale 1ns / 1ps
+
+module dff_testbench;
+    reg clk;
+    reg reset;
+    reg D;
+    wire Q;
+
+    // Подключение тестируемого модуля (предполагаем, что модуль d_flip_flop уже существует)
+    d_flip_flop uut (
+        .clk(clk),
+        .reset(reset),
+        .D(D),
+        .Q(Q)
+    );
+
+    // Генерация тактового сигнала
+    initial begin
+        clk = 0;
+        forever #5 clk = ~clk; // Тактовый сигнал с периодом 10 нс
+    end
+
+    // Инициализация теста
+    initial begin
+        // Инициализация сигналов
+        reset = 1;
+        D = 0;
+        #10;
+        reset = 0; // Сброс released
+        #10;
+        
+        // Тестирование различных значений D
+        D = 1; #20;
+        D = 0; #20;
+        D = 1; #20;
+        D = 0; #20;
+        
+        // Завершение симуляции
+        $finish;
+    end
+
+    // Отслеживание изменений
+    initial begin
+        $monitor("Time: %0t, D: %b, Q: %b", $time, D, Q);
+    end
+endmodule
