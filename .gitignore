@@ -1,1 +1,28 @@
-Nothing should be ignored based on the provided file changes, as only a source code file (`user_creation_recipe.rb`) was added without any build artifacts, dependencies, or temporary files.
+```
+# PHP compiled files
+*.phpc
+*.php~
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
