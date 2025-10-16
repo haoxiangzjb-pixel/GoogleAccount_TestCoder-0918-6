@@ -1,20 +1,92 @@
 ```
-# Assembly/object files
-*.o
-*.obj
-*.asm~
+# Zig compiler distribution
+zig-linux-x86_64-0.13.0/
+zig-*.tar.xz
 
-# Logs and temp files
-*.log
+# JSON files (likely build artifacts or temporary)
+*.json
+
+# Compressed archives
+*.tar.xz
+*.gz
+*.zip
+*.rar
+*.7z
+*.bz2
+*.xz
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Temporary files
 *.tmp
-*.swp
+*.temp
+*.log
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Environment
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
 .env
 .env.local
 *.env.*
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Build directories
+build/
+dist/
+target/
+out/
+bin/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.ENV
+
+# Dependency directories
+node_modules/
+julia-*/
+zig*/
+
+# Gradle
+.gradle/
+
+# MyPy cache
+.mypy_cache/
+
+# Pytest cache
+.pytest_cache/
+
 ```
