@@ -1,52 +1,41 @@
 ```
-# Database files
-*.sql
+# Compiled files
+*.cr
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
 *.swp
-*.swo
 
-# Editor/IDE files
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
 .vscode/
 .idea/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Build artifacts
-dist/
-build/
-target/
-*.out
-*.exe
-*.dll
-*.so
-*.a
 
 # Dependencies
 node_modules/
-.venv/
 venv/
-.env/
+.venv/
+__pycache__/
 .mypy_cache/
 .pytest_cache/
-coverage/
-htmlcov/
-*.coverage
+dist/
+build/
+target/
+.gradle/
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Compressed files
 *.zip
