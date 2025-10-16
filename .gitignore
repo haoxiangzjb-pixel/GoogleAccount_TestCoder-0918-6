@@ -1,4 +1,8 @@
 ```
-# Compiled files
-*.r
+# Temp files
+*.tmp
+temp_*
+
+# Logs
+*.log
 ```
