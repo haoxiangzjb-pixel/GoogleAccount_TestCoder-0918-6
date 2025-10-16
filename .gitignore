@@ -1,20 +1,12 @@
 ```
-# Thrift generated files
-*.thrift.g
-*.thrift.cpp
-*.thrift.h
-*.thrift.js
-*.thrift.py
-*.thrift.rb
-*.thrift.java
-*.thrift.php
-*.thrift.perl
-*.thrift.cocoa
-*.thrift.csharp
-*.thrift.go
-*.thrift.d
-*.thrift.st
-*.thrift.erl
-*.thrift.rs
-*.thrift.ts
+# R plots and generated images
+Rplots.pdf
+*.png
+
+# Temporary files
+*.tmp
+*.swp
+
+# Logs
+*.log
 ```
