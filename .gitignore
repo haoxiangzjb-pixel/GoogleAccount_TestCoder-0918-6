@@ -2,15 +2,10 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
 *.out
 
 # Dependencies
-target/
-Cargo.lock
+vendor/
 
 # Logs and temp files
 *.log
@@ -25,8 +20,4 @@ Cargo.lock
 .env
 .env.local
 *.env.*
-
-# Rust-specific
-**/target/
-Cargo.lock
 ```
