@@ -1,12 +1,14 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.o
+*.obj
+*.out
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+*.framework/
+*.a/
+*.dylib/
+*.so/
 
 # Logs and temp files
 *.log
@@ -16,20 +18,26 @@ node_modules/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Django specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-db.sqlite3
-media/
-staticfiles/
-.DS_Store
-Thumbs.db
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.swiftmodule/
+*.hmap/
+*.ipa/
+*.app/
+build/
+DerivedData/
+
+# Core Xcode files
+*.momd/
+*.storyboardc/
+*.nib/
+*.car/
+*.lproj/
 ```
