@@ -1,32 +1,30 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Julia build artifacts and dependencies
+*.ji
+*.jl.c
+*.jl.o
+*.jl.so
+*.jl.dylib
+*.jl.dll
+*.jl.lib
+*.jl.a
+*.jl.tar.gz
 
-# Dependencies
-target/
-Cargo.lock
+# Julia package directories
+.julia/
+Pkg.add/
+Pkg.build/
+deps/build.log
 
-# Logs and temp files
+# Julia temporary files
+*.tmp.jl
+*.bak.jl
+
+# General Julia artifacts
+__pycache__/
+.DS_Store
+Thumbs.db
 *.log
 *.tmp
 *.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Rust-specific
-**/target/
-Cargo.lock
 ```
