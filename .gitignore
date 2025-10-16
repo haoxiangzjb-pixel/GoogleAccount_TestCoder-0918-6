@@ -1,5 +1,1 @@
-(book.xml is a source/config file, so no ignores needed)
-
-```text
-
-```
+Nothing to ignore - the added file 'greeting_module.ex' is a source code file (Elixir module) and no build artifacts, dependencies, or temporary files are present in the changes.
