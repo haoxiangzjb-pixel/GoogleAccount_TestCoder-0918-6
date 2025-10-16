@@ -1,17 +1,31 @@
 ```
-# Temporary files
+# Compiled files
+*.class
+
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs and temp files
+*.log
 *.tmp
-*.temp
+*.swp
 
-# JSON files that might be temporary/config
-*.json
-!*.json  # Keep all JSON files unless specifically ignored
+# Environment
+.env
+.env.local
+*.env.*
 
-# Session/config files
-*session.json
-*config.json
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# Backup files
-*.bak
-*.backup
+# Build directories
+build/
+dist/
+target/
 ```
