@@ -1,1 +1,7 @@
-Nothing should be ignored since the added file is a source code file (.erl) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# GraphQL schema files
+*.graphql
+
+# If these are generated files, ignore them
+schema.graphql
+```
