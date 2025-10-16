@@ -1,18 +1,14 @@
 ```
 # Compiled and build artifacts
+*.class
 *.o
 *.obj
-*.a
-*.so
-*.dylib
-*.dll
-*.exe
+*.out
 
 # Dependencies
-Pods/
-Carthage/
-build/
-DerivedData/
+target/
+lib_managed/
+project/target/
 
 # Logs and temp files
 *.log
@@ -22,20 +18,9 @@ DerivedData/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # Environment
 .env
 .env.local
 *.env.*
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
