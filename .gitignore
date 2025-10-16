@@ -1,12 +1,15 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# Editors
-.vscode/
-.idea/
+# Dependencies
+.venv/
+venv/
+pip-log.txt
+pipenv/
+.Python
+*.egg-info/
 
 # Logs and temp files
 *.log
@@ -18,15 +21,29 @@
 .env.local
 .env.*
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
+# Coverage reports
+.coverage
+htmlcov/
+.coverage.*
+
+# Testing
 .pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# Distribution / packaging
 dist/
 build/
-target/
-.gradle/
+*.egg
+*.pyc
+*.pyo
+*.pyd
+.Python
+__pycache__/
+.coverage
+.pytest_cache
+.mypy_cache
+.hypothesis
+.DS_Store
+Thumbs.db
 ```
