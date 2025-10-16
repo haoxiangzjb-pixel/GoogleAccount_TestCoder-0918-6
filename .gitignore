@@ -1,12 +1,19 @@
 ```
-# Executable files
-max_finder
-
-# Output files
-*.txt
-
-# Compiled artifacts
+# Compiled files
+*.ji
 *.o
 *.obj
 *.out
+
+# Dependencies
+julia-*/
+.Julia/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
 ```
