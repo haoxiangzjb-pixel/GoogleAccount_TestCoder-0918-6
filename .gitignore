@@ -1,1 +1,4 @@
-(useCounter.jsx is a source file, no build artifacts, dependencies, or temp files in the changes, so output nothing)
+```
+# Compiled and build artifacts
+*.ex
+```
