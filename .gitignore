@@ -1,47 +1,38 @@
-```
-# System files
-.DS_Store
-Thumbs.db
+```yml
+# Configuration files
+*.yml
+*.yaml
 
-# Environment files
+# Serverless framework
+.serverless/
+.sls/
+.serverless_plugins/
+
+# Environment and temporary files
 .env
 .env.local
-*.env.*
-
-# Logs
+*.tmp
 *.log
 
-# Temporary files
-*.tmp
+# Editors and IDEs
+.vscode/
+.idea/
 *.swp
 *.swo
 
-# Backup files
-*~
-*.bak
-*.backup
+# Dependencies and build artifacts
+node_modules/
+dist/
+build/
+target/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# System files
+.DS_Store
+Thumbs.db
 ```
