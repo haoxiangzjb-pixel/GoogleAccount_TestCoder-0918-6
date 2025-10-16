@@ -1,40 +1,41 @@
 ```
-# TypeScript/JavaScript build artifacts
-*.js.map
-*.tsbuildinfo
-dist/
-build/
-lib/
-out/
-.nyc_output/
-coverage/
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# Dependencies
-node_modules/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+# Virtual environments
+venv/
+.venv/
+env/
 
 # Logs
 *.log
 
-# OS
-.DS_Store
-Thumbs.db
-
 # Temporary files
 *.tmp
-*.temp
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python cache
+.mypy_cache/
+.pytest_cache/
+
+# Build artifacts
+dist/
+build/
+target/
 ```
-
-Wait, let me reconsider. The only added file is `Product.ts`, which is a source code file. There are no build artifacts, dependency directories, or temporary files in the changes list. Following rule #6, if the changes contain only source files and no build artifacts, dependencies, or temp files, I should output nothing.
-
-(empty)
