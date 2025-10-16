@@ -20,6 +20,8 @@ public:
 	void LookUp(float Value);
 	void Turn(float Value);
 	void Jump();
+	void StartSprinting();
+	void StopSprinting();
 
 private:
 	// Movement variables
