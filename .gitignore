@@ -1,53 +1,44 @@
-```gitignore
-# Python
+```
+# Compiled Python files
+*.pyc
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
 
-# Byte-compiled / optimized / DLL files
-*.pyc
-*.pyo
-*.pyd
-*.so
-*.egg
-*.egg-info/
-dist/
-build/
-*.dist-info/
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Build artifacts
+dist/
+build/
+target/
+
 # Coverage
-.coverage
+coverage/
 htmlcov/
-.coverage.*
-coverage.xml
+.coverage
 
-# Testing
-.pytest_cache/
+# Python cache
 .mypy_cache/
-.hypothesis/
+.pytest_cache/
 
-# OS
+# System files
 .DS_Store
 Thumbs.db
 ```
