@@ -1,1 +1,36 @@
-Nothing should be ignored based on the provided file changes. The only added file is `factorial_method.rb`, which is a source code file and should not be ignored.
+```
+# Compiled files
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.cmxs
+*.exe
+*.out
+
+# Build artifacts
+_dbuild/
+_build/
+*.native
+*.byte
+
+# Editor/IDE files
+*.swp
+*.swo
+*.tmp
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+```
