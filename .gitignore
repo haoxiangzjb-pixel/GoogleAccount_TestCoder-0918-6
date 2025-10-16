@@ -1,15 +1,43 @@
 ```
-# LaTeX build artifacts
-*.aux
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+target/
+
+# Dependencies
+lib/
+project/target/
+*.lock
+
+# Editors
+.idea/
+.vscode/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Logs
 *.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Scala specific
+*.tasty
+*.jar
+*.class
+lib_managed/
+src_managed/
+project/project/
+*.bsp
 ```
