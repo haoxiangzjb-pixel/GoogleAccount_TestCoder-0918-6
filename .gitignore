@@ -1,32 +1,40 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.venv*/
+.ENV
+.env.bak
+.env.dev
+.env.local
+.env.prod
+.env.staging
+.env.test
+.env*
+.pytest_cache/
+.mypy_cache/
+.coverage
+coverage/
+htmlcov/
+*.coverage.*
 
-# Dependencies
-vendor/
-
-# Logs and temp files
+# Logs
 *.log
 *.tmp
-*.swp
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# System files
+# OS
 .DS_Store
 Thumbs.db
 ```
