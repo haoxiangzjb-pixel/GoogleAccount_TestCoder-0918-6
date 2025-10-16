@@ -1,7 +1,1 @@
-```
-# Executables
-max_finder
-
-# Temporary files
-*.txt
-```
+Nothing needs to be added to .gitignore since the only change is adding a single Fortran source file (.f90) without any build artifacts, dependencies, or temporary files.
