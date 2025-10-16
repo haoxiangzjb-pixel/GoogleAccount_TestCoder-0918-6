@@ -1,5 +1,35 @@
-(service-config.yaml is a source/config file, so no ignores needed)
+```
+# Compiled Python files
+*.pyc
+__pycache__/
 
-```yaml
+# Virtual environments
+venv/
+.venv/
+env/
 
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage reports
+.coverage
+coverage/
+htmlcov/
+
+# Python cache
+.mypy_cache/
+.pytest_cache/
 ```
