@@ -1,32 +1,39 @@
 ```
 # Compiled and build artifacts
-*.vcd
-*.vvp
-*.out
-*.bin
+*.exe
+*.dll
+*.so
+*.a
 *.obj
-*.o
+*.out
+bin/
+obj/
 
 # Dependencies
-lib/
-deps/
-build/
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
 target/
+.gradle/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+.env.*
+
 # Editors
 .vscode/
 .idea/
 
-# Simulation and synthesis tools
-*.fst
-*.ghw
-*.vcd
-*.raw
-sim/
-work/
+# System files
+.DS_Store
+Thumbs.db
 ```
