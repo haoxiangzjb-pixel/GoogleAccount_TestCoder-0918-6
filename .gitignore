@@ -1,40 +1,5 @@
 ```
-# Gradle
-.gradle/
-build/
-.libs/
-!gradle/wrapper/gradle-wrapper.jar
-
-# Kotlin
-*.class
-*.jar
-*.war
-*.ear
-*.zip
-*.tar
-*.tar.gz
-
-# IDE
-.idea/
-*.iml
-*.ipr
-*.iws
-.vscode/
-
-# System
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-*.coverage
+# Temp files
+*.fuTVqWFDHr.cr
+tmp.*
 ```
