@@ -1,77 +1,26 @@
 ```
-# Configuration files that might be generated
-*config*.xml
-
-# Temporary and backup files
-*.tmp
-*~
-*.bak
-*.backup
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-.env.*
-
-# IDE and editor files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Build artifacts and dependencies (if any)
-dist/
-build/
-target/
-node_modules/
-.venv/
-venv/
-__pycache__/
-*.pyc
-*.class
+# Compiled and build artifacts
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+*.hi
 
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
-.pytest_cache/
-.mypy_cache/
+# Dependencies
+.cabal-sandbox/
+dist/
+dist-newstyle/
+.stack-work/
 
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
