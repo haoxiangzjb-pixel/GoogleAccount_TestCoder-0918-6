@@ -1,72 +1,40 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# Dependencies
-target/
-Cargo.lock
+# Virtual environments
+venv/
+.venv/
+env/
 
-# Logs and temp files
+# Logs
 *.log
+
+# Temporary files
 *.tmp
 *.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
+# Coverage reports
+.coverage
 coverage/
 htmlcov/
-.coverage
 
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
+# Python cache
 .pytest_cache/
 .mypy_cache/
 
-# Node specific
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Java specific
-*.class
-*.jar
-*.war
-*.ear
-.DS_Store
-Thumbs.db
-
-# Rust specific
-**/*.rs.bk
-```
-
-Wait, let me reconsider this. The only file added is `ownership_demo_2025.rs` which is a Rust source file. There are no build artifacts, dependency directories, or temporary files in the changes. According to rule 6, if the change list contains only source files and no build artifacts, dependencies, or temp files, I should output an empty .gitignore.
-
-```
-
+# Distribution artifacts
+dist/
+build/
+*.egg-info/
 ```
