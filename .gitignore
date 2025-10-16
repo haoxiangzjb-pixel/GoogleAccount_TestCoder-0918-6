@@ -1,21 +1,18 @@
 ```
-# Compiled and build artifacts
+# R plots and generated files
+Rplots.pdf
+
+# Dependencies and build artifacts
+lib/
+bin/
+*.so
+*.dll
+*.dylib
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
 
-# Dependencies
-target/
-Cargo.lock
-
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
 
 # Environment
 .env
@@ -23,12 +20,7 @@ Cargo.lock
 *.env.*
 
 # Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Rust-specific
-**/target/
-Cargo.lock
+.Rproj.user/
+.Rhistory
+.RData
 ```
