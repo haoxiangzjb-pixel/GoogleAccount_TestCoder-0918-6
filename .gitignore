@@ -1,1 +1,27 @@
-Nothing to ignore - the change list contains only a source code file (.rb) without any build artifacts, dependencies, or temporary files.
+```
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+.terraform.lock.hcl
+
+# Temporary and backup files
+*.tmp
+*.bak
+*~
+.swp
+.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
