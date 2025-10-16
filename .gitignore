@@ -1,36 +1,5 @@
 ```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.pdf
-*.dvi
-*.ps
-*.synctex.gz
-*.fdb_latexmk
-*.fls
-*.xdv
-*.run.xml
-*.bcf
-*.xml
-*.synctex
-*.synctex(busy)
-*.synctex.gz(busy)
-
-# Temp files
-*.tmp
-*.bak
-*.backup
-
-# System files
-.DS_Store
-Thumbs.db
+# VBA files are source code - don't ignore them
+# format_excel_macro.vba
+# ywffwexpeb.vba
 ```
