@@ -1,72 +1,30 @@
 ```
-# Compiled files
-*.adb
-*.ali
-*.o
-*.obj
-*.pyc
-*.class
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Logs and temp files
+# Configuration backup
+*.ini.bak
+*.cfg.bak
+
+# Logs
 *.log
+
+# Temporary files
 *.tmp
+*.temp
+*~
+```
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+Wait, let me reconsider this. The only file added is `db_config.ini`, which appears to be a configuration file that should likely be tracked in version control since it's probably needed for the application to run. The current .gitignore is empty and there are no build artifacts, dependencies, or temporary files in the changes.
 
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+Actually, looking at this again - `db_config.ini` is likely a configuration file that contains database settings and might contain sensitive information like passwords. In that case, it should be ignored.
+
+```
+# Environment and config files
+.env
+.env.local
+*.env.*
+db_config.ini
 ```
