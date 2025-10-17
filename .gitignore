@@ -1,4 +1,40 @@
-```toml
-# Configuration files
-*.toml
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Docker
+.dockerignore
+*.dockerfile
+Dockerfile.*
+
+# Go specific
+*.a
+*.so
+*.dylib
+*.exe
+*.dll
+*.out
+*.test
+*.prof
+*.cache
+!*.go
 ```
