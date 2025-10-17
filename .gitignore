@@ -1,12 +1,23 @@
-```
-# R plots and generated images
-Rplots.pdf
-*.png
+```python
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# Temporary files
-*.tmp
-*.swp
+# Dependencies
+venv/
+.venv/
+.env
+.env.local
+*.env.*
 
 # Logs
 *.log
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
