@@ -1,19 +1,55 @@
 ```
-#Temp files
-*.tmp
-*.temp
-*.hcl
+# Compiled files
+*.mex*
+*.o
+*.obj
+*.dll
+*.so
+*.a
+*.lib
+*.dylib
+*.class
 
-#Editors
+# MATLAB specific
+*.fig
+*.mat
+*.mex*
+*.p
+*.prj
+*.slx
+*.sfx
+*.xvc
+
+# Build directories
+build/
+dist/
+out/
+target/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
+
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-#System files
+# Logs
+*.log
+*.tmp
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# System files
 .DS_Store
 Thumbs.db
-
-#Logs
-*.log
 ```
