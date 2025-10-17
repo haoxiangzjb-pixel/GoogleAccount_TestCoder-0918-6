@@ -1,4 +1,7 @@
 ```
-# Configuration files
-*.xml
+# Dependencies
+packages-microsoft-prod.deb
+
+# Generated files
+processed_numbers_29880.txt
 ```
