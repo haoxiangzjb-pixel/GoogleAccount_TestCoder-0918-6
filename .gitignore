@@ -1,15 +1,27 @@
 ```
-# Database and temporary files
-*.sql
-*.db
-*.sqlite
-*.sqlite3
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
 
 # Temporary files
 *.tmp
-*.temp
-*.log
+*.swp
 
-# Random files
-rand_name.txt
+# Package manager
+package-lock.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
 ```
