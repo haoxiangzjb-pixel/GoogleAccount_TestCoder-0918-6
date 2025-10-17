@@ -1,1 +1,28 @@
-(circle_area_d28f09ac748f890c.lua is a source code file, and there are no build artifacts, dependencies, or temporary files in the changes)
+```
+# Compiled files
+*.beam
+*.app
+*.beam/
+*.app/
+
+# Erlang-specific directories
+ebin/
+include/
+priv/
+
+# Dependencies
+.rebar3/
+_build/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
