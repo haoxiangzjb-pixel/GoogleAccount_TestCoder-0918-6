@@ -1,8 +1,1 @@
-```
-# Compiled and build artifacts
-*.js
-*.min.js
-*.bundle.js
-dist/
-build/
-```
+Nothing to output - the change list contains only a source file (WelcomeMessage.jsx) and no build artifacts, dependencies, or temp files that need to be ignored.
