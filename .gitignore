@@ -1,38 +1,53 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Zig build artifacts and dependencies
+zig-linux-x86_64-0.11.0/
+zig-*/
+*.zig.html
+doc/
+lib/build_runner.zig
+lib/c.zig
+lib/compiler_rt/
+lib/include/
+lib/init-exe/
+lib/init-lib/
+lib/libc/
+
+# Common build artifacts
+build/
+dist/
+target/
 
 # Dependencies
 node_modules/
 venv/
 .venv/
 __pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
+*.egg-info/
+.Python/
 
-# Logs and temp files
-*.log
-*.tmp
+# Editor/IDE files
+.vscode/
+.idea/
 *.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Compressed files
 *.zip
@@ -53,8 +68,5 @@ Thumbs.db
 *.Z
 *.lz
 *.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+
 ```
