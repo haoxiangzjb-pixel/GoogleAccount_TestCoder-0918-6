@@ -1,30 +1,32 @@
 ```
-# Environment files
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Tests
+.pytest_cache/
+coverage/
+htmlcov/
+.coverage
+
+# Environment
+.venv/
+venv/
 .env
 .env.local
 *.env.*
 
-# Configuration backup
-*.ini.bak
-*.cfg.bak
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
 # Logs
 *.log
 
-# Temporary files
+# Temp files
 *.tmp
-*.temp
-*~
-```
-
-Wait, let me reconsider this. The only file added is `db_config.ini`, which appears to be a configuration file that should likely be tracked in version control since it's probably needed for the application to run. The current .gitignore is empty and there are no build artifacts, dependencies, or temporary files in the changes.
-
-Actually, looking at this again - `db_config.ini` is likely a configuration file that contains database settings and might contain sensitive information like passwords. In that case, it should be ignored.
-
-```
-# Environment and config files
-.env
-.env.local
-*.env.*
-db_config.ini
 ```
