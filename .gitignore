@@ -1,1 +1,31 @@
-(restart_service.yml is a config file, no build artifacts, dependencies, or temp files in the changes - output nothing)
+```
+# Compiled files
+*.class
+
+# Dependencies
+lib/
+libs/
+jars/
+target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build artifacts
+build/
+dist/
+out/
+```
