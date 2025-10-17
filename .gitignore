@@ -1,57 +1,48 @@
 ```
-# VBA/Office files
-*.vba
-*.bas
-*.xlsm
-*.xls
-*.xlsx
-*.doc
-*.docx
-*.ppt
-*.pptx
-
-# Compiled files
-*.pyc
-*.class
+# Compiled and build artifacts
 *.o
-*.exe
-*.dll
-*.so
-*.a
 *.obj
 *.out
+*.adb
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-target/
-.gradle/
+.julia/
+julia-*/
 
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
+# Logs and temp files
+*.log
 *.tmp
+*.swp
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
+# Editors
+.vscode/
+.idea/
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+*.egg-info/
+.eggs/
+
+# Build directories
+build/
+dist/
+*.egg
+*.whl
+*.spec
 
 # Compressed files
 *.zip
@@ -72,4 +63,12 @@ htmlcov/
 *.Z
 *.lz
 *.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# System files
+.DS_Store
+Thumbs.db
 ```
