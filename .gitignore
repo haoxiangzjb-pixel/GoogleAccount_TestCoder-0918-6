@@ -1,21 +1,13 @@
 ```
-# Dependencies
-node_modules/
-
-# Logs
+# Compiled and build artifacts
+*.vcd
+*.fst
 *.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editor
-.vscode/
-.idea/
-
-# Build artifacts
-dist/
-build/
-*.js.map
+*.txt
+*.out
+*.bin
+*.hex
+*.mem
+*.sv
+*.v
 ```
