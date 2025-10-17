@@ -1,8 +1,1 @@
-```
-# Ansible playbooks
-*.yml
-*.yaml
-
-# But preserve the specific playbook that was added
-!restart_service_playbook_98765.yml
-```
+Nothing should be ignored based on the provided file changes. The added file 'user-profile.component.ts' is a source code file that should be tracked in version control.
