@@ -1,3 +1,30 @@
-(postgres_connection_9d3f7a2b.py is a source file, so nothing should be ignored)
+```
+# XML files generated during testing/development
+*.xml
 
-(empty — output nothing)
+# If this is a Python project with test artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment and dependency directories
+.venv/
+venv/
+env/
+.env
+.env.local
+.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs and cache
+*.log
+*.tmp
+*.cache
+```
