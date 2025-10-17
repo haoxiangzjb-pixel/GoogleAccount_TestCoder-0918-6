@@ -2,12 +2,15 @@
 # Compiled and build artifacts
 *.o
 *.obj
+*.exe
+*.dll
+*.so
+*.a
 *.out
 
 # Dependencies
-.Packages/
-.build/
-DerivedData/
+target/
+Cargo.lock
 
 # Logs and temp files
 *.log
@@ -17,7 +20,7 @@ DerivedData/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
@@ -25,7 +28,7 @@ DerivedData/
 *.swp
 *.swo
 
-# System files
-.DS_Store
-Thumbs.db
+# Rust-specific
+**/target/
+Cargo.lock
 ```
