@@ -1,24 +1,41 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-.nimble/
-nimcache/
-
-# Logs and temp files
+```powershell
+# PowerShell related
+*.ps1xml
+*.psc1
+*.psd1
+*.psm1
+*.pssc
+*.psrc
+*.clixml
+*.diagspec
 *.log
 *.tmp
-*.swp
+*.temp
 
-# Editors
-.vscode/
-.idea/
-
-# Environment
+# Environment and config
 .env
 .env.local
 *.env.*
+
+# System files
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build/Output directories
+build/
+dist/
+out/
+target/
+bin/
+obj/
+
+# Logs
+*.log
 ```
