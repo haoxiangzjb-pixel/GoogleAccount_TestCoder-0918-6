@@ -1,42 +1,21 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.class
-*.pyc
-__pycache__/
+# Deployment files
+*deployment*.yaml
+*.yaml.swp
 
-# Dependencies
-node_modules/
-venv/
-.venv/
+# Temp files
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
 .env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
 
 # Editors
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Build directories
-build/
-dist/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+# Logs
+*.log
 ```
