@@ -1,25 +1,4 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.app
-*.o
-*.obj
-
-# Dependencies
-ebin/
-deps/
-_build/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Workflow files
+test-workflow.yml
 ```
