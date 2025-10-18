@@ -1,235 +1,25 @@
 ```
-# Dependencies
-node_modules/
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-.env.
-
-# Package manager
-package-lock.json
-yarn.lock
-pnpm-lock.yaml
-
-# IDE
-.vscode/
-.idea/
-
-# OS generated
-.DS_Store
-Thumbs.db
-
 # Temporary files
 *.tmp
 *.swp
 *.swo
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Logs
+*.log
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.pytest_cache/
-.mypy_cache/
+# Environment files
+.env
+.env.local
+*.env.*
 
-# Build outputs
-dist/
-build/
-*.out
-*.exe
-*.dll
-*.so
-*.a
-*.obj
+# Editor/IDE files
+.vscode/
+.idea/
 
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
-# Java
-*.class
-*.jar
-*.war
-*.ear
-target/
-.gradle/
-build/
-
-# Go
-*.exe
-*.dll
-*.so
-*.dylib
-
-# C/C++
-*.o
-*.a
-*.obj
-*.out
-
-# Node.js
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Ruby
-*.gem
-*.rbc
-.bundle/
-.coverage
-.rspec
-test.rbx
-spec/reports/
-spec/examples.txt
-src/spec/
-cucumber.yml
-*.rerun
-.rakeTasks
-
-# Rust
-target/
-Cargo.lock
-
-# .NET
-*.user
-*.suo
-*.pdb
-[Bb]in/
-[Oo]bj/
-[Dd]ebug/
-[Rr]elease/
-packages/
-*.nupkg
-[TestRr]esults/
-*.testlog
-.vs/
-
-# Android
-*.apk
-*.aab
-*.ap_
-build/
-.gradle/
-local.properties
-captures/
-
-# iOS
-*.ipa
-*.app
-*.xcodeproj/
-*.xcworkspace/
-*.xcuserstate
-*.xccheckout
-*.playground/
-DerivedData/
-*.hmap
-*.gcm
-
-# Julia
-julia-*/
-
-# Zig
-zig*/
-
-# Web
-public/
-assets/
-*.min.js
-*.min.css
-
-# Documentation
-docs/_build/
-*.rst~
-
-# Testing
-.nyc_output/
-coverage/
-*.lcov
-*.profdata
-*.profraw
-
-# Database
-*.db
-*.db-journal
-*.sqlite
-*.sqlite3
-
-# Configuration
-config/
-secrets/
-*.key
-*.pem
-*.crt
-*.cert
-*.p12
-*.pfx
-
-# Cache
-.cache/
-*.cache
-*.swp
-*.swo
-
-# Temporary
-tmp/
-temp/
+# System files
 .DS_Store
 Thumbs.db
-ehthumbs.db
-Icon?
-.Spotlight-V100
-.Trashes
-*.DS_Store
-.DS_Store?
-._*
-.SHLX
-.SynologyWorkingDirectory
-.AppleDouble
-.LSOverride
-Icon
-**/.AppleDouble/**
-**/.DS_Store**
-**/.DS_Store?**
-**/.folder**
-**/.Spotlight-V100**
-**/.Trashes**
-**/ehthumbs.db**
-**/Thumbs.db**
+
+# Database/sql files
+*.sql
 ```
