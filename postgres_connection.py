@@ -63,6 +63,8 @@ def main():
         cursor.close()
         conn.close()
         print("Connection closed.")
+    else:
+        print("Could not connect to database, but will still create random file")
     
     # Generate a random filename
     random_filename = generate_random_filename()
