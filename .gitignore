@@ -1,4 +1,16 @@
 ```
-# Protocol buffer files
-*.proto
+#Temp files
+*.tmp
+*.rs.bk
+*.rs.swp
+
+#Rust specific
+target/
+Cargo.lock
+*.so
+*.dylib
+*.dll
+
+#Temp file from changes
+tmp.8muJXNwtIP.rs
 ```
