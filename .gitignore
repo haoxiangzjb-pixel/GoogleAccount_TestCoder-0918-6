@@ -1,1 +1,1 @@
-(document_2638.tex is a source file, not a build artifact or dependency, so no .gitignore rules needed)
+Nothing should be ignored based on the provided file changes. The added file `useListManager.jsx` is a source code file that should be tracked in version control.
