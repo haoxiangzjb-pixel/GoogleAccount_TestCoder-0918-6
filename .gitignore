@@ -1,42 +1,40 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.class
+# Compiled Python files
 *.pyc
 __pycache__/
 
-# Dependencies
-node_modules/
+# Virtual environments
 venv/
 .venv/
-.env
-.env.local
-.env.*
+env/
 
-# Logs and temp files
+# Logs
 *.log
+
+# Temporary files
 *.tmp
 *.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-.coverage
+# Coverage reports
 coverage/
 htmlcov/
+.coverage
 
-# Build directories
-build/
-dist/
-target/
-.gradle/
+# Python cache
 .mypy_cache/
 .pytest_cache/
+
+# Distribution artifacts
+dist/
+build/
+*.egg-info/
 ```
