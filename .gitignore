@@ -1,82 +1,69 @@
 ```
-# Compiled and build artifacts
-*.f
-*.f90
-*.o
-*.obj
-*.exe
-*.out
+# Kotlin/Gradle build artifacts
+build/
+.gradle/
+.kotlinc/
+
+# Kotlin specific
+*.kotlin_metadata
+*.kotlin_built
+*.class
+
+# Gradle
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
 
 # Dependencies
-.julia/
-.zig/
+.libs/
+lib/
 
-# Logs and temp files
+# Compiler tools
+kotlinc/
+kapt
+kapt.bat
+kotlin
+kotlin.bat
+kotlinc
+kotlinc-js
+kotlinc-js.bat
+kotlinc-jvm
+kotlinc-jvm.bat
+kotlinc.bat
+
+# Build system
+build/
+target/
+
+# Logs
 *.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
 
 # Environment
 .env
 .env.local
 .env.*
 
-# Coverage reports
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Python
+# Python (if mixed project)
 __pycache__/
 *.pyc
 *.pyo
+*.pyd
 .Python
 *.so
-*.egg
-*.egg-info/
-dist/
-build/
-*.egg-info
-*.dist-info
-
-# Node.js
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Virtual environments
-venv/
-.venv/
-env/
-ENV/
-
-# Gradle
-.gradle/
-build/
-
-# Rust
-target/
-
-# Go
-*.o
-*.a
-*.so
-*.exe
-
-# Java
-*.class
-*.jar
-*.war
-*.ear
-*.war
-*.ear
-*.hprof
-.DS_Store
 
 # Compressed files
 *.zip
