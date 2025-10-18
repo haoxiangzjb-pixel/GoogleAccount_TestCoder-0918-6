@@ -1,25 +1,32 @@
 ```
 # Compiled and build artifacts
-*.beam
-*.app
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.exe
+*.out
 *.o
 *.obj
 
 # Dependencies
-ebin/
-deps/
-_build/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+_dune/
+.opam/
+esy.lock/
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System files
-.DS_Store
-Thumbs.db
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
