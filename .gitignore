@@ -1,13 +1,18 @@
 ```
-# Compiled files
-*.o
-*.obj
-*.out
+# Jenkins artifacts
+*.jpi
+*.hpi
+*.war
+**/target/
 
-# Build artifacts
-build/
-dist/
-target/
+# Logs
+*.log
+**/logs/
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Dependencies
 node_modules/
@@ -15,51 +20,6 @@ venv/
 .venv/
 __pycache__/
 *.egg-info/
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+build/
+dist/
 ```
