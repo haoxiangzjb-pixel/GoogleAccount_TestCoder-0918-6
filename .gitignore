@@ -1,4 +1,10 @@
 ```
 # Compiled and build artifacts
-*.ex
+*.css.map
+*.min.css
+*.bundle.css
+
+# Temp files
+*.tmp
+*.temp
 ```
