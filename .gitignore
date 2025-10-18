@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added file 'sq12qK3QWe.adb' appears to be a source code file (Ada source file) which should not be ignored.
+```
+# XML files
+*.xml
+```
