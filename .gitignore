@@ -1,4 +1,4 @@
 ```
-# Auto-generated files
-api_response_*.json
+*.tmp
+tmp.*
 ```
