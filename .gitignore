@@ -1,50 +1,5 @@
-```
-# Environment files
-.env
-.env.local
-*.env.*
+(variable_string.hcl is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
 
-# Logs
-*.log
+```hcl
 
-# Temporary files
-*.tmp
-*.swp
-
-# Editor/IDE files
-.vscode/
-.idea/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Node.js
-node_modules/
-
-# Build artifacts
-dist/
-build/
-target/
-
-# Virtual environments
-venv/
-.venv/
-.env/
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Cache directories
-.mypy_cache/
-.pytest_cache/
-.gradle/
 ```
