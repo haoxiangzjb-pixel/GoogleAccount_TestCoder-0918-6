@@ -1,11 +1,24 @@
-(service-config-12345.yaml is a config file, so it should not be ignored)
+```yaml
+# YAML configuration files that might contain sensitive data
+*.yml
+*.yaml
 
-(service-config-12345.yaml is a specific config file that was added, but since it's a config file with a specific name pattern, it might be a generated/temporary file - however, it's still a config file and not a build artifact, dependency, or temp file that should be ignored by default)
+# If these are Ansible playbooks, ignore common Ansible artifacts
+ansible/
+*.retry
+*.log
 
-(Only added a config file, no build artifacts, dependencies, or temp files present)
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
 
-(service-config-12345.yaml is a YAML config file, which is source/config content, not a build artifact or temp file)
+# System files
+.DS_Store
+Thumbs.db
 
-(No build artifacts, dependency directories, or temporary files detected in changes - only a config file was added)
-
-(empty - no ignores needed)
+# Logs
+*.log
+```
