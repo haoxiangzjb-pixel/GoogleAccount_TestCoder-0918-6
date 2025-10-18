@@ -1,19 +1,13 @@
-```perl
-# Compiled and build artifacts
-*.pl~
+```
+# Ada build artifacts
+*.o
+*.ali
+*.adb~
 
-# Logs and temp files
+# Temporary files
 *.tmp
-*.log
-
-# Editors
-.vscode/
-.idea/
 *.swp
-*.swo
 
-# Environment
-.env
-.env.local
-*.env.*
+# Logs
+*.log
 ```
