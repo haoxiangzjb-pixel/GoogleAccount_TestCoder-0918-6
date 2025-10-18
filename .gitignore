@@ -1,37 +1,6 @@
 ```
-# Julia-specific ignores
-*.ji
-*.jl.cov
-*.jl.mem
-*.so
-*.dll
-*.dylib
-
-# Dependencies and build artifacts
-.julia/
-build/
-dist/
-*.o
-*.obj
-
-# Editors and IDEs
-.julia_scratch/
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage and testing
-.coverage
-coverage/
-htmlcov/
+# Shell script backup/swap files
+*.sh.swp
+*.sh.swo
+*~
 ```
