@@ -1,34 +1,9 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.class
-*.pyc
-__pycache__/
+# JSON files that might be temporary/api responses
+*.json
+!*.json  # But don't ignore all json files since they might be config/data files
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Build directories
-dist/
-build/
-target/
+# If these are temporary API response files, ignore them specifically
+api_response.json
+e32be97294e1bd3a.json
 ```
