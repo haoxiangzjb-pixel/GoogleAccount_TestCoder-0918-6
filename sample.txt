@@ -1,0 +1,5 @@
+This is a sample text file.
+This file contains some sample words.
+The word 'sample' appears multiple times in this file.
+Words like 'this', 'file', and 'words' appear several times.
+Let's see how the word frequency counter works.
