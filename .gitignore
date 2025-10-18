@@ -1,43 +1,51 @@
 ```
+# Temporary files
+*.tmp
+tmp.*
+
 # Compiled files
-*.csproj.user
-*.useros
-*.userprefs
-*.suo
-*.user
-*.aps
-*.ncb
+*.o
 *.obj
-*.log
-*.pch
-*.ilk
-*.exp
-*.lib
-*.dll
 *.exe
-*.pdb
-*.iobj
-*.ipdb
-*.tlog
-*.metagen
-*.opendb
-*.VC.db
-*.VC.VC.opendb
-*.rsp
-*.rej
-*~
+*.dll
+*.so
+*.a
+*.out
+
+# Haskell specific
+*.hi
+*.o
+dist/
+dist-newstyle/
+.cabal-sandbox/
+cabal-dev/
+*.prof
+*.vix
+*.tix
+*.dyn_o
+*.dyn_hi
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
 *.swp
 *.swo
 
 # Dependencies
-packages/
-bin/
-obj/
-out/
-.vs/
-.vscode/
-_ReSharper*/
-*.sln.DotSettings
-*.user.DotSettings
-*.DotSettings.user
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 ```
