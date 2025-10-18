@@ -1,50 +1,49 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
+# Julia specific
+*.ji
+*.jl.c
+*.jl.o
+*.jl.so
+*.jl.dylib
+*.jl.dll
+*.jl.lib
+*.jl.exp
+*.jl.pdb
+*.jl.ilk
+*.jl.iobj
+*.jl.ipdb
+
+# Dependencies
+.julia/
+.julia_packages/
+
+# Build artifacts
+build/
+dist/
+lib/
+deps/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
 
 # Logs
 *.log
 
-# Temporary files
-*.tmp
-*.swp
+# Environment
+.env
+.env.local
+*.env.*
 
-# Editor/IDE files
-.vscode/
-.idea/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Node.js
-node_modules/
-
-# Build artifacts
-dist/
-build/
-target/
-
-# Virtual environments
-venv/
-.venv/
-.env/
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Coverage reports
+# Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Cache directories
-.mypy_cache/
-.pytest_cache/
-.gradle/
+# System files
+.DS_Store
+Thumbs.db
 ```
