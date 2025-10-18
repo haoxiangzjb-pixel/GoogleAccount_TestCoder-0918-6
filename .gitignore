@@ -1,58 +1,15 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-
 # Dependencies
-target/
-.gradle/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+node_modules/
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Logs
+*.log
 
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-dist/
-build/
-*.egg
-
-# Java specific
-*.jar
-*.war
-*.ear
-hs_err_pid*.log
-
-# MyPy
-.mypy_cache/
-.dmypy.json
-dmypy.json
-
-# Pytest
-.pytest_cache/
-
-# Image files (not to be ignored)
-# .png, .jpg, .jpeg, .bmp, .gif, .webm files are preserved
+# Package manager
+package-lock.json
 ```
