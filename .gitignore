@@ -1,1 +1,45 @@
-Nothing should be ignored based on the provided file changes. The added file `MainActivity_8937.kt` is a source code file that should be tracked in version control.
+```
+# Compiled files
+*.csproj.user
+*.useros
+*.suo
+*.user
+*.cache
+*.dll
+*.exe
+*.pdb
+*.obj
+*.log
+
+# Dependencies
+packages/
+node_modules/
+vendor/
+
+# Build outputs
+bin/
+obj/
+Debug/
+Release/
+_build/
+dist/
+build/
+
+# IDE
+.vs/
+.vscode/
+*.userprefs
+*.useros
+*.user
+
+# Temp files
+*.tmp
+*~
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.
+```
