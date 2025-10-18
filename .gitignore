@@ -1,10 +1,19 @@
 ```
 # Compiled and build artifacts
-*.vcd
-*.fst
+*.pyc
+__pycache__/
+
+# Logs and temp files
 *.log
 *.tmp
+*.swp
 
-# Simulation and synthesis outputs
-dff_sim
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
