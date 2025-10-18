@@ -1,28 +1,53 @@
 ```
-# Compiled and build artifacts
-*.mex*
-*.o
-*.obj
-*.a
-*.so
-*.dll
-*.exe
+# Compiled files
+*.hs~
 
-# Dependencies
-matlab/
-*.mat
-*.fig
-
-# Logs and temp files
-*.log
-*.tmp
+# Backup files
+*~
+*.bak
 *.swp
+
+# GHC and Cabal build artifacts
+dist/
+dist-newstyle/
+.cabal-sandbox/
+cabal-dev/
+*.o
+*.hi
+*.chi
+*.chs.h
+*.dyn_o
+*.dyn_hi
+*.p_o
+*.p_hi
+*.s
+*.hcr
+*.prof
+*.aux
+*.hp
+*.eventlog
+*.dump-*
+
+# Stack
+.stack-work/
+.stack/
+.stack-repl-history
+
+# Environment and temp files
+.env
+.env.local
+.env.*
+*.tmp
+*.temp
+*.log
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System files
+# OS
 .DS_Store
 Thumbs.db
 ```
