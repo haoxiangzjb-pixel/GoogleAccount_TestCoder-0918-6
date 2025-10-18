@@ -1,25 +1,5 @@
-```
-# Compiled and build artifacts
-*.ji
-*.o
-*.obj
-*.out
+(book.xml is a source/config file, so no ignores needed)
 
-# Dependencies
-.julia/
-*.jl.cov
-*.jl.mem
+```xml
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.julia_scratch/
 ```
