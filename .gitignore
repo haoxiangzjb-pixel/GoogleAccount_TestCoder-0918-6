@@ -1,5 +1,30 @@
 ```
-#Temp files
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.log
+
+# Dependencies
+.terraform.lock.hcl
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
 *.tmp
-tmp.*.json
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
 ```
