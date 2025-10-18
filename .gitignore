@@ -1,5 +1,4 @@
-(postgres_connect_9372.py is a source file, no build artifacts, dependencies, or temp files in the changes, so no ignores needed)
-
-```gitignore
-
+```
+# Compiled and build artifacts
+*.r
 ```
