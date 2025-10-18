@@ -1,1 +1,10 @@
-Nothing should be ignored in this case, as the added file is a standard HTML source file and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Swap files
+swap_output_*.txt
+swap_template
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+```
