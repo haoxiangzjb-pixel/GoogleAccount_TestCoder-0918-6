@@ -1,1 +1,35 @@
-Nothing should be ignored based on the provided file changes. The added file 'Functionecd7061e.cs' is a source code file (.cs extension) which should not be added to .gitignore according to rule #7. Since there are no build artifacts, dependencies, or temp files in the changes, no .gitignore rules are needed.
+```
+# Gradle
+.gradle/
+build/
+!gradle.properties
+!build.gradle.kts
+!settings.gradle.kts
+
+# Compiled files
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar
+*.tar.gz
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# System
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+```
