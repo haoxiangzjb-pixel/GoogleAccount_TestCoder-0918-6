@@ -1,48 +1,100 @@
 #include <iostream>
-#include <fstream>
 #include <vector>
 #include <algorithm>
 #include <random>
 #include <string>
+#include <fstream>
 
-std::string generateRandomFilename() {
+int findMax(const std::vector<int>& arr) {
+    if (arr.empty()) {
+        throw std::runtime_error("Array is empty");
+    }
+    
+    int max = arr[0];
+    for (size_t i = 1; i < arr.size(); ++i) {
+        if (arr[i] > max) {
+            max = arr[i];
+        }
+    }
+    return max;
+}
+
+// Функция для генерации случайного имени файла
+std::string generateRandomFileName() {
     const std::string charset = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789";
     std::random_device rd;
     std::mt19937 gen(rd());
     std::uniform_int_distribution<> dis(0, charset.size() - 1);
     
-    std::string filename = "output_";
-    for (int i = 0; i < 10; ++i) {
-        filename += charset[dis(gen)];
+    std::string fileName = "max_program_";
+    for (int i = 0; i < 8; ++i) {
+        fileName += charset[dis(gen)];
     }
-    filename += ".txt";
+    fileName += ".cpp";
     
-    return filename;
+    return fileName;
 }
 
 int main() {
-    // Example array - in a real scenario you might read from user input or file
-    std::vector<int> arr = {3, 7, 2, 9, 1, 5, 8, 4, 6};
+    // Пример массива
+    std::vector<int> numbers = {3, 7, 2, 9, 1, 5, 8, 4, 6};
     
+    try {
+        int maxNumber = findMax(numbers);
+        std::cout << "Максимальное число в массиве: " << maxNumber << std::endl;
+        
+        // Генерируем случайное имя файла
+        std::string randomFileName = generateRandomFileName();
+        
+        // Создаем содержимое программы
+        std::string programContent = R"(
+#include <iostream>
+#include <vector>
+#include <algorithm>
+
+int findMax(const std::vector<int>& arr) {
     if (arr.empty()) {
-        std::cout << "Array is empty!" << std::endl;
+        throw std::runtime_error("Array is empty");
+    }
+    
+    int max = arr[0];
+    for (size_t i = 1; i < arr.size(); ++i) {
+        if (arr[i] > max) {
+            max = arr[i];
+        }
+    }
+    return max;
+}
+
+int main() {
+    std::vector<int> numbers = {3, 7, 2, 9, 1, 5, 8, 4, 6}; // Пример массива
+    
+    try {
+        int maxNumber = findMax(numbers);
+        std::cout << "Максимальное число в массиве: " << maxNumber << std::endl;
+    } catch (const std::exception& e) {
+        std::cerr << "Ошибка: " << e.what() << std::endl;
         return 1;
     }
     
-    // Find maximum element
-    int max_element = *std::max_element(arr.begin(), arr.end());
-    
-    // Generate random filename
-    std::string filename = generateRandomFilename();
-    
-    // Write the maximum value to the file
-    std::ofstream file(filename);
-    if (file.is_open()) {
-        file << "Maximum value in the array: " << max_element << std::endl;
+    return 0;
+}
+)";
+        
+        // Сохраняем программу в файл со случайным именем
+        std::ofstream file(randomFileName);
+        if (!file.is_open()) {
+            std::cerr << "Не удалось создать файл: " << randomFileName << std::endl;
+            return 1;
+        }
+        
+        file << programContent;
         file.close();
-        std::cout << "Maximum value " << max_element << " written to file: " << filename << std::endl;
-    } else {
-        std::cout << "Could not open file for writing!" << std::endl;
+        
+        std::cout << "Программа сохранена в файл: " << randomFileName << std::endl;
+        
+    } catch (const std::exception& e) {
+        std::cerr << "Ошибка: " << e.what() << std::endl;
         return 1;
     }
     
