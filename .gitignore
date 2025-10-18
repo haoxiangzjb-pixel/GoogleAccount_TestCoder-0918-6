@@ -1,45 +1,58 @@
 ```
-# Compiled files
-*.csproj.user
-*.useros
-*.suo
-*.user
-*.cache
-*.dll
-*.exe
-*.pdb
-*.obj
+# Docker-related
+Dockerfile*
+
+# Logs and temp files
 *.log
-
-# Dependencies
-packages/
-node_modules/
-vendor/
-
-# Build outputs
-bin/
-obj/
-Debug/
-Release/
-_build/
-dist/
-build/
-
-# IDE
-.vs/
-.vscode/
-*.userprefs
-*.useros
-*.user
-
-# Temp files
 *.tmp
-*~
-.DS_Store
-Thumbs.db
+*.swp
 
 # Environment
 .env
 .env.local
-.env.
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
