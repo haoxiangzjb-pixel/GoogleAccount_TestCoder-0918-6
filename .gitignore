@@ -1,1 +1,43 @@
-Nothing should be ignored in this case, as the only added file is a markdown file (w0BxgS2LOq.md) which is a source/config file and not a build artifact, dependency, or temp file.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# Dependencies
+Pods/
+Carthage/
+build/
+*.xcodeproj/
+*.xcworkspace/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Swift specific
+*.swiftmodule
+*.swiftdo
+DerivedData/
+```
