@@ -1,49 +1,13 @@
 ```
-# Julia specific
-*.ji
-*.jl.c
-*.jl.o
-*.jl.so
-*.jl.dylib
-*.jl.dll
-*.jl.lib
-*.jl.exp
-*.jl.pdb
-*.jl.ilk
-*.jl.iobj
-*.jl.ipdb
-
-# Dependencies
-.julia/
-.julia_packages/
-
-# Build artifacts
-build/
-dist/
-lib/
-deps/
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
+# Temporary files
 *.tmp
+*.temp
+*~
 
-# Logs
-*.log
+# YAML temporary files
+*.yml.swp
+*.yaml.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# System files
-.DS_Store
-Thumbs.db
+# Remove the specific temp file pattern
+tmp.*
 ```
