@@ -1,35 +1,73 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Puppet related
+*.pp.bak
+*.rb.bak
+.rubocop.yml
+.puppet-lint.rc
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
+# Common ignores
 *.log
 *.tmp
 *.swp
+*~
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Django specific
-*.pyc
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python (if present)
 __pycache__/
+*.pyc
 *.pyo
 *.pyd
-db.sqlite3
-media/
-staticfiles/
+.Python
+*.so
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.ENV
+
+# Node (if present)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Gradle
+.gradle/
+build/
+
+# Maven
+target/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*~
 .DS_Store
 Thumbs.db
 ```
