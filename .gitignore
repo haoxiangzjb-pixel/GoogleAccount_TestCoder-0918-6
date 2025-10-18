@@ -1,1 +1,33 @@
-Nothing should be ignored based on the provided file changes. The added file 'focus-input-directive.vue' is a source code file that should be tracked in version control.
+```
+# VBA/Office files
+*.vba
+*.bas
+*.vbs
+*.vbe
+*.db
+*.accdb
+*.mdb
+*.xlsb
+*.xlsm
+*.xlam
+*.xltm
+
+# Excel specific
+*.tmp
+*~.tmp
+*.local.xml
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Editor/IDE files
+*.swp
+*.swo
+*.tmp
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+```
