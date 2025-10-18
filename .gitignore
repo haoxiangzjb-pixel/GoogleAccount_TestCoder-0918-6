@@ -1,13 +1,42 @@
 ```
-# Temporary files
+# ML/Compiler artifacts
+*.ml
+
+# Compiled and binary files
+*.pyc
+__pycache__/
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
 *.swo
 
-# Logs
-*.log
+# Environment
+.env
+.env.local
+*.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
 
@@ -15,40 +44,10 @@
 .DS_Store
 Thumbs.db
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Node.js
-node_modules/
-
-# Build artifacts
-dist/
-build/
-target/
-
-# Virtual environments
-venv/
-.venv/
-.env/
-
 # Coverage
 coverage/
 htmlcov/
 .coverage
-
-# MyPy
-.mypy_cache/
-
-# Pytest
-.pytest_cache/
 
 # Compressed files
 *.zip
