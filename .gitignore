@@ -1,14 +1,4 @@
 ```
-# Temp files
-*.tmp
-temp_*.txt
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
-*.log
+# CI/CD
+.github/workflows/
 ```
