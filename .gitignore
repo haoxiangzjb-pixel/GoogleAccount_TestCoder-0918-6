@@ -1,53 +1,39 @@
 ```
-# Compiled files
-*.hs~
-
-# Backup files
-*~
-*.bak
-*.swp
-
-# GHC and Cabal build artifacts
-dist/
-dist-newstyle/
-.cabal-sandbox/
-cabal-dev/
+# Compiled and build artifacts
 *.o
-*.hi
-*.chi
-*.chs.h
-*.dyn_o
-*.dyn_hi
-*.p_o
-*.p_hi
-*.s
-*.hcr
-*.prof
-*.aux
-*.hp
-*.eventlog
-*.dump-*
+*.obj
+*.class
+*.pyc
+__pycache__/
+*.swiftmodule
+*.sib
+*.dSYM/
 
-# Stack
-.stack-work/
-.stack/
-.stack-repl-history
-
-# Environment and temp files
+# Dependencies
+node_modules/
+venv/
+.venv/
 .env
 .env.local
-.env.*
-*.tmp
-*.temp
+*.env.*
+
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS
+# System files
 .DS_Store
 Thumbs.db
+
+# Build directories
+build/
+dist/
+target/
+.gradle/
+.cargo/
 ```
