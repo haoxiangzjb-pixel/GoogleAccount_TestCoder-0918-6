@@ -1,25 +1,12 @@
 ```
 # Compiled and build artifacts
-*.beam
-*.app
 *.o
 *.obj
-
-# Dependencies
-ebin/
-deps/
-_build/
+*.out
+find_max
+result_*.txt
 
 # Logs and temp files
-*.log
 *.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+*.log
 ```
