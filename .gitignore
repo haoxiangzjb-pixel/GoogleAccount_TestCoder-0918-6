@@ -4,49 +4,32 @@
 __pycache__/
 *.o
 *.obj
-*.class
-*.exe
-*.dll
-*.so
-*.a
-*.out
 
 # Dependencies
-node_modules/
-venv/
 .venv/
-.env
-.env.local
-.env.*
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Distribution / build artifacts
-dist/
-build/
-target/
-*.tar
-*.gz
-*.zip
-*.rar
-*.7z
+# Backup files
+*~
+*.bak
+*.backup
 
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
-
-# Testing
-.coverage
-coverage/
-htmlcov/
-.pytest_cache/
-.mypy_cache/
 ```
