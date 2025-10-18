@@ -1,19 +1,19 @@
-```toml
-# Configuration files
-*.toml
+```
+# Compiled and build artifacts
+*.beam
+*.app
+*.o
+*.obj
 
 # Dependencies
-.julia/
-.julia-*/
+ebin/
+deps/
+_build/
 
 # Logs and temp files
 *.log
 *.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
+*.swp
 
 # Editors
 .vscode/
