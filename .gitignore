@@ -1,10 +1,19 @@
 ```perl
-# Compiled and build artifacts
+# Perl-specific
 *.pl~
 
-# Logs and temp files
+# Temp files
 *.tmp
+*.swp
+*.swo
+
+# Logs
 *.log
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
@@ -12,8 +21,7 @@
 *.swp
 *.swo
 
-# Environment
-.env
-.env.local
-*.env.*
+# OS
+.DS_Store
+Thumbs.db
 ```
