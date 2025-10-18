@@ -1,0 +1,10 @@
+2023-06-15 10:00:01 INFO Application started
+2023-06-15 10:00:02 ERROR Database connection failed
+2023-06-15 10:00:03 INFO User login successful
+2023-06-15 10:00:04 ERROR File not found: config.txt
+2023-06-15 10:00:05 DEBUG Processing request
+2023-06-15 10:00:06 WARN Low memory warning
+2023-06-15 10:00:07 ERROR Authentication failed
+2023-06-15 10:00:08 INFO User logout
+2023-06-15 10:00:09 ERROR Connection timeout
+2023-06-15 10:00:10 INFO Application shutdown

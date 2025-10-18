@@ -1,25 +1,12 @@
-```toml
-# Configuration files
-*.toml
-
-# Dependencies
-.julia/
-.julia-*/
+```
+# Compiled and build artifacts
+*.pl~
 
 # Logs and temp files
-*.log
 *.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
+*.swp
 
 # Editors
 .vscode/
 .idea/
-
-# System files
-.DS_Store
-Thumbs.db
 ```
