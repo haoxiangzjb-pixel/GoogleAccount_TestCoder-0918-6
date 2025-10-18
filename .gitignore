@@ -1,10 +1,38 @@
 ```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# TypeScript/JavaScript build artifacts
+*.js
+*.tsbuildinfo
+dist/
+build/
+lib/
+out/
+temp/
 
-# Tests
-.pytest_cache/
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage and test reports
+coverage/
+htmlcov/
+.nyc_output/
+*.lcov
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
