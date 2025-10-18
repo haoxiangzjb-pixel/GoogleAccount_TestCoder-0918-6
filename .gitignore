@@ -1,35 +1,43 @@
 ```
-# Gradle
-.gradle/
-build/
-!gradle.properties
-!build.gradle.kts
-!settings.gradle.kts
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# Compiled files
-*.class
-*.jar
-*.war
-*.ear
-*.zip
-*.tar
-*.tar.gz
+# Virtual environments
+venv/
+.venv/
+env/
 
-# IDE
-.idea/
-*.iml
-*.ipr
-*.iws
-
-# System
-.DS_Store
-Thumbs.db
+# Testing
+.pytest_cache/
+.coverage
+coverage/
 
 # Logs
 *.log
 
-# Environment
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Environment files
 .env
 .env.local
 *.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
 ```
