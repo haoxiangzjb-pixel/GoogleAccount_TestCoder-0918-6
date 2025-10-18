@@ -1,36 +1,21 @@
 ```
-# Compiled files
-*.cmi
-*.cmo
-*.cma
-*.cmx
-*.cmxa
-*.cmxs
-*.exe
+# Assembly/build artifacts
+*.asm
+*.o
+*.obj
 *.out
 
-# Build artifacts
-_dbuild/
-_build/
-*.native
-*.byte
-
-# Editor/IDE files
-*.swp
-*.swo
-*.tmp
+# Editors
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Environment
+.env
+.env.local
+.env.*
 ```
