@@ -1,29 +1,12 @@
 ```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.swo
-*.swp
+# Swap result files
+swap_result_*.txt
 
-# Dependencies
-Packages/
-.build/
-DerivedData/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
+*.swp
+*.swo
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Logs
+*.log
 ```
