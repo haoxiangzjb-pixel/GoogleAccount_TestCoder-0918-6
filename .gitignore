@@ -1,67 +1,8 @@
 ```
-# Puppet related
-**/modules/
-**/spec/fixtures/modules/
-**/.tmp/
-**/.vagrant/
-**/vendor/
+# Kubernetes manifests
+*.yaml
+*.yml
 
-# Common system files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependencies and build artifacts
-node_modules/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-*.pot
-*.pyc
-*.pyo
-*.so
-*.egg-info/
-.egg-info/
-dist/
-build/
-*.out
-*.o
-*.obj
-*.dll
-*.so
-*.a
-*.class
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-htmlcov/
+# Keep the generated k8s file out of version control
+k8s-service-*.yaml
 ```
