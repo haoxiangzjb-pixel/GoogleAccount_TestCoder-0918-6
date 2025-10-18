@@ -1,1 +1,8 @@
-(empty)
+```
+# Temporary files
+*.tmp
+*.temp
+
+# JSON files that might be temporary/config
+*.json
+```
