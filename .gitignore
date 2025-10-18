@@ -1,1 +1,38 @@
-(empty)
+```
+# Compiled and build artifacts
+*.class
+*.groovy.class
+*.jar
+*.war
+*.ear
+build/
+target/
+
+# Dependencies
+.gradle/
+node_modules/
+lib/
+libs/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# System files
+.DS_Store
+Thumbs.db
+```
