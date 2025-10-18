@@ -1,24 +1,11 @@
 ```
-# Compiled and build artifacts
-*.ex
-compile_info_*.ex
-
-# Dependencies
-.julia/
-.zig-cache/
-target/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
+# Environment files
 .env
 .env.local
 .env.*
 
-# Editors
-.vscode/
-.idea/
+# Configuration backup/temp files
+*.bak
+*.tmp
+*~
 ```
