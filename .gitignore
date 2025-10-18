@@ -1,11 +1,11 @@
 ```
-# Backup files
-*backup_*.sh
+# Shell script artifacts
+*.sh.swp
+*.sh~
 
-# Temporary files
+# Temp files
 *.tmp
-*.swp
-*.swo
+*.temp
 
 # Logs
 *.log
