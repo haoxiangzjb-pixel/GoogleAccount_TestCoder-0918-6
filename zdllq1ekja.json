@@ -1,0 +1,30 @@
+{
+  "status": "success",
+  "data": {
+    "users": [
+      {
+        "id": 1,
+        "name": "John Doe",
+        "email": "john@example.com",
+        "active": true
+      },
+      {
+        "id": 2,
+        "name": "Jane Smith",
+        "email": "jane@example.com",
+        "active": false
+      },
+      {
+        "id": 3,
+        "name": "Bob Johnson",
+        "email": "bob@example.com",
+        "active": true
+      }
+    ],
+    "total_count": 3,
+    "page": 1,
+    "per_page": 10
+  },
+  "message": "Users retrieved successfully",
+  "timestamp": "2023-10-18T10:30:00Z"
+}
