@@ -1,5 +1,25 @@
-(postgres_connect_9372.py is a source file, no build artifacts, dependencies, or temp files in the changes, so no ignores needed)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.ali
+*.o.adb
+*.ali.adb
 
-```gitignore
+# Dependencies
+*.deps
+*.gpr
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
