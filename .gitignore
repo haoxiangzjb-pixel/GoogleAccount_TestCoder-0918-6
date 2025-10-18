@@ -1,34 +1,3 @@
-```yaml
-# Configuration and deployment files
-*.yaml
-*.yml
+(get_processes.ps1 is a PowerShell script file, which is a source code file, so it should not be added to .gitignore)
 
-# Environment and temporary files
-.env
-.env.local
-*.tmp
-*.log
-
-# Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependencies and build artifacts
-node_modules/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-dist/
-build/
-target/
-.venv/
-venv/
-.env.d/
-
-# System files
-.DS_Store
-Thumbs.db
-```
+(empty — output nothing)
