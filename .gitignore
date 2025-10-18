@@ -1,15 +1,12 @@
 ```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-venv/
-.venv/
-.env
-.env.local
-.env.
+# Compiled and build artifacts
+*.tsbuildinfo
+*.js
+*.js.map
+*.d.ts
+
+# Dependencies
+node_modules/
 
 # Logs and temp files
 *.log
@@ -20,7 +17,18 @@ venv/
 .vscode/
 .idea/
 
-# OS
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+.env.*
+
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+
+# Distribution and build
+dist/
+build/
+target/
 ```
