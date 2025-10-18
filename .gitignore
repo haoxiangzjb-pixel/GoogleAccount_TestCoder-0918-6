@@ -1,11 +1,15 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.o
+*.obj
+*.out
+*.ali
 
 # Dependencies
-.venv/
-venv/
+*.lib
+*.a
+*.so
+*.dll
 
 # Logs and temp files
 *.log
@@ -20,8 +24,38 @@ venv/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# OS generated files
+# Build directories
+build/
+dist/
+target/
+
+# Python specific (if applicable)
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# MyPy cache
+.mypy_cache/
+
+# Pytest cache
+.pytest_cache/
+
+# Gradle
+.gradle/
+
+# Temporary files
+*.tmp
+*~
+\#*\#
 .DS_Store
 Thumbs.db
 ```
