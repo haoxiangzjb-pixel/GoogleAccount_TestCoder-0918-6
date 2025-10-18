@@ -1,9 +1,65 @@
 ```
-# Environment files
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+target/
+Cargo.lock
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Configuration files that might contain sensitive data
-*.ini
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.Pytest_cache/
+
+# Node
+node_modules/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.venv.bak/
+env.bak/
+
+# Build directories
+build/
+dist/
+*.egg-info/
+
+# Rust specific
+**/*.rs.bk
+```
+Wait, I need to reconsider this. The only file added is `ownership_demo.rs` which is a Rust source file. There are no build artifacts, dependency directories, or temporary files in the changes list. According to rule #6, if the changes contain only source files and no build artifacts, dependencies, or temp files, I should output an empty .gitignore.
+
+```
+
 ```
