@@ -1,0 +1,31 @@
+service: nodejs-lambda-service
+
+provider:
+  name: aws
+  runtime: nodejs18.x
+  region: us-east-1
+  stage: \${opt:stage, 'dev'}
+  memorySize: 128
+  timeout: 10
+  environment:
+    STAGE: \${self:provider.stage}
+
+functions:
+  hello:
+    handler: handler.hello
+    events:
+      - http:
+          path: hello
+          method: get
+          cors: true
+
+plugins:
+  - serverless-offline
+
+package:
+  exclude:
+    - node_modules/**
+    - .git/**
+    - .serverless/**
+    - serverless.yml
+    - README.md
