@@ -1,11 +1,1 @@
-```
-# VBA files
-*.vba
-
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
-*.log
-```
+Nothing to output - the change list contains only a source file (.vue) which should not be ignored.
