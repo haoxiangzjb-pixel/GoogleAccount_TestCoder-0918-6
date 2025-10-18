@@ -1,24 +1,10 @@
-```yaml
-# YAML configuration files that might contain sensitive data
-*.yml
-*.yaml
-
-# If these are Ansible playbooks, ignore common Ansible artifacts
-ansible/
-*.retry
+```
+# Compiled and build artifacts
+*.vcd
+*.fst
 *.log
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
 *.tmp
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
+# Simulation and synthesis outputs
+dff_sim
 ```
