@@ -1,61 +1,25 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.ali
+# VBA specific ignores
+*.vba.bak
+*.vbw
+*.vbr
 
-# Dependencies
-*.lib
-*.a
-*.so
-*.dll
-
-# Logs and temp files
-*.log
+# Editor/IDE files
 *.tmp
 *.swp
+*.swo
+
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Build directories
-build/
-dist/
-target/
-
-# Python specific (if applicable)
-__pycache__/
-*.pyc
-*.pyo
-.Python
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# MyPy cache
-.mypy_cache/
-
-# Pytest cache
-.pytest_cache/
-
-# Gradle
-.gradle/
-
-# Temporary files
-*.tmp
+# Backup and temp files
 *~
-\#*\#
+.#*
 .DS_Store
 Thumbs.db
 ```
