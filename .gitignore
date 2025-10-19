@@ -1,29 +1,39 @@
 ```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.swo
-*.swp
+# Julia specific
+*.ji
+*.jl.cov
+*.jl.mem
+*.o
+*.so
+*.dylib
+*.dll
 
 # Dependencies
-Packages/
-.build/
-DerivedData/
+.julia/
+deps/
+test/
 
-# Logs and temp files
+# Build artifacts
+build/
+dist/
+lib/
+bin/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+
+# Logs
 *.log
-*.tmp
 
 # Environment
 .env
 .env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+*.env.*
 ```
