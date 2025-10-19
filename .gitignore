@@ -1,1 +1,28 @@
-Nothing should be ignored based on the provided file changes. The added file 'enMXWBtiNC.jsx' is a source code file that should be tracked in version control.
+```
+# Lua specific
+lua/
+*.lua~
+
+# Dependencies and build artifacts
+deps/
+build/
+dist/
+*.so
+*.dll
+*.dylib
+
+# Environment and temp files
+.env
+.env.local
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+```
