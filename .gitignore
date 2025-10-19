@@ -1,34 +1,23 @@
-```yaml
-# Configuration and deployment files
-*.yaml
-*.yml
-
-# Environment and temporary files
-.env
-.env.local
-*.tmp
-*.log
-
-# Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependencies and build artifacts
-node_modules/
-__pycache__/
+```
+# Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
-dist/
-build/
-target/
+__pycache__/
+
+# Dependencies
 .venv/
 venv/
-.env.d/
 
-# System files
-.DS_Store
-Thumbs.db
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
