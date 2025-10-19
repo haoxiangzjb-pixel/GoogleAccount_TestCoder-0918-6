@@ -1,7 +1,3 @@
-```
-# Temporary files
-*.tmp
+(button-shadow-style-7f3b9a.css is a CSS file, which is a source code file, so it should not be added to .gitignore)
 
-# Generated files
-*.json
-```
+(empty - output nothing)
