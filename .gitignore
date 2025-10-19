@@ -1,8 +1,23 @@
 ```
-# Kubernetes manifests
-*.yaml
-*.yml
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Keep the generated k8s file out of version control
-k8s-service-*.yaml
+# Dependencies
+.nimble/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
