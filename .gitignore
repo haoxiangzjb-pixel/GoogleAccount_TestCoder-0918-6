@@ -1,10 +1,11 @@
 ```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# XML files
+*.xml
 
-# Tests
-.pytest_cache/
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
 ```
