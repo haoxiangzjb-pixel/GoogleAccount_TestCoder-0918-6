@@ -1,1 +1,8 @@
-(empty)
+```
+# SQL query files (if they are auto-generated)
+*.sql
+
+# If this is a generated query file, you might want to ignore it
+# Otherwise, remove this line if the SQL file is manually created
+insert_users_query_*.sql
+```
