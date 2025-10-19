@@ -1,3 +1,30 @@
-(date-formatter-pipe-407aeowl.ts is a TypeScript source file, which should not be ignored)
+```
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.dvi
+*.ps
+*.pdf
+*.synctex.gz
 
-(empty — output nothing)
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# System files
+.DS_Store
+Thumbs.db
+
+# LaTeX packages and distributions
+texmf-var/
+```
