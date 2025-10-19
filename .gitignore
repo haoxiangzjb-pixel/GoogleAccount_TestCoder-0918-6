@@ -1,8 +1,16 @@
 ```
-# Compiled and build artifacts
+# Compiled files
 *.o
 *.obj
+*.exe
+*.dll
+*.so
+*.a
 *.out
+
+# Build directories
+build/
+dist/
 
 # Dependencies
 node_modules/
@@ -11,28 +19,23 @@ venv/
 __pycache__/
 .mypy_cache/
 .pytest_cache/
-dist/
-build/
-target/
-.gradle/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
 
 # System files
 .DS_Store
 Thumbs.db
+.env
+.env.local
+*.env.*
 
 # Coverage
 coverage/
@@ -58,4 +61,8 @@ htmlcov/
 *.Z
 *.lz
 *.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
