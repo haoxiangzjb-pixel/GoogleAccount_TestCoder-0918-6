@@ -1,36 +1,27 @@
 ```
+# R-specific ignores
+*.RData
+*.Rhistory
+.Rproj.user/
+.Rprofile.swp
+
 # Compiled and build artifacts
-*.class
 *.o
 *.obj
+*.so
+*.dll
+*.exe
 
 # Dependencies
-venv/
-.venv/
-__pycache__/
-*.pyc
+library/
+lib/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
-.env
-.env.local
-*.env.*
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-build/
-dist/
-target/
+.Renviron
+.Rprofile
 ```
