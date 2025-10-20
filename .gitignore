@@ -1,12 +1,9 @@
 ```
 # Compiled and build artifacts
-*.class
 *.o
 *.obj
-
-# Dependencies
-.gradle/
-build/
+*.out
+max_finder
 
 # Logs and temp files
 *.log
@@ -22,45 +19,13 @@ build/
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
+# Coverage and testing
 coverage/
 htmlcov/
 .coverage
+*.coverage
 
-# MyPy
-.mypy_cache/
-
-# Pytest
-.pytest_cache/
-
-# Distribution / packaging
-dist/
-*.tar.gz
-*.whl
-*.egg
-*.egg-info/
-
-# Compression
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
+# System files
+.DS_Store
+Thumbs.db
 ```
