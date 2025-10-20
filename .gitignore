@@ -1,3 +1,35 @@
-(script_714363.lua is a source code file, so it should not be added to .gitignore)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-Nothing to ignore.
+# Dependencies
+vendor/
+*.mod
+*.sum
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Distribution
+dist/
+build/
+target/
+```
