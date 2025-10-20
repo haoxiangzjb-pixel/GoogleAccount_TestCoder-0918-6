@@ -1,31 +1,18 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.so
-*.a
-*.exe
-*.dll
+# Crystal build artifacts
+*.cr
 
-# Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
+# Temp files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Environment
 .env
 .env.local
-.env.
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
+*.env.*
 
 # Editors
 .vscode/
@@ -33,47 +20,8 @@ venv/
 *.swp
 *.swo
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Distribution / packaging
-dist/
-build/
-*.tar.gz
-*.whl
-*.egg
-*.egg-info/
-
-# MyPy cache
-.mypy_cache/
-.dmypy.json
-dmypy.json
-
-# PyTest cache
-.pytest_cache/
-
-# Jupyter Notebook
-.ipynb_checkpoints
-
-# Git
-.git/
-
-# Gradle
-.gradle/
-build/
-
-# Target directories (Rust, etc.)
-target/
-
-# Julia
-julia-*/
-
-# Zig
-zig*/
+# Dependencies
+lib/
+deps/
+.crystal/
 ```
