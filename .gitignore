@@ -1,4 +1,4 @@
 ```
-# Configuration and source files only - no build artifacts, dependencies, or temp files detected
-# No .gitignore rules needed for this project
+# Deployment and config files
+nodejs-deployment.yaml
 ```
