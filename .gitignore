@@ -1,11 +1,17 @@
 ```
 # Compiled and build artifacts
-*.pl~
+*.o
+*.obj
+*.mod
+*.exe
 
-# Environment
-.env
-.env.local
-.env.
+# Dependencies
+dist/
+build/
+*.so
+*.a
+*.dylib
+*.dll
 
 # Logs and temp files
 *.log
@@ -15,4 +21,25 @@
 # Editors
 .vscode/
 .idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+
+# System
+.DS_Store
+Thumbs.db
 ```
