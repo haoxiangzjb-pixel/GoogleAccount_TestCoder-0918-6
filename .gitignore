@@ -1,31 +1,12 @@
 ```
 # Compiled and build artifacts
-*.beam
-*.app
-*.appup
-*.rel
-
-# Dependencies
-_deps/
-_rebar/
-_rebuild/
+*.cr
 
 # Logs and temp files
-*.log
 *.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
+*.log
 
 # Editors
 .vscode/
 .idea/
-
-# Elixir/OTP specific
-ebin/
-include/
-priv/
 ```
