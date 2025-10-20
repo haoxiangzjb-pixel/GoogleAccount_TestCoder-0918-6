@@ -1,29 +1,14 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Compiled Elixir files
+*.beam
+*.ex~
 
-# Virtual environments
-venv/
-.venv/
-env/
+# Build artifacts
+ebin/
+_build/
+cover/
+erl_crash.dump
 
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.pyc
-__pycache__/
+# Dependencies
+deps/
 ```
