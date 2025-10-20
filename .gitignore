@@ -1,1 +1,42 @@
-Nothing should be ignored based on the provided file changes. The added file `MainActivity_8937.kt` is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+
+# Dependencies
+lib/
+libs/
+target/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Package management
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+```
