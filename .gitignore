@@ -1,49 +1,22 @@
 ```
-# Compiled files
-*.csproj.user
-*.userprefs
-*.suo
-*.user
-*.aps
-*.ncb
-*.obj
-*.log
-*.ilk
-*.pdb
-*.userosscache
-*.sln.docstates
+# Compiled and build artifacts
+*.rs.bk
+target/
 
 # Dependencies
-packages/
-bin/
-obj/
+Cargo.lock
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 
 # Environment
 .env
 .env.local
 .env.*
-
-# Editor/IDE
-.vs/
-.vscode/
-*.swp
-*.swo
-Thumbs.db
-.DS_Store
-
-# Build results
-[Dd]ebug/
-[Dd]ebugPublic/
-[Rr]elease/
-[Rr]eleases/
-x64/
-x86/
-build/
-bld/
-[Bb]in/
-[Oo]bj/
-
-# User-specific files
-*.userprefs
-*.useroscache
 ```
