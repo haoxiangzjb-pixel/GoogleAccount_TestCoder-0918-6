@@ -1,6 +1,4 @@
 ```
-# Shell script backup/swap files
-*.sh.swp
-*.sh.swo
-*~
+# Configuration files
+*.hcl
 ```
