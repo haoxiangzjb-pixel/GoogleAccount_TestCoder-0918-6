@@ -1,34 +1,20 @@
 ```
-# Compiled and build artifacts
-*.tsbuildinfo
-*.js
-*.js.map
-*.d.ts
+# Compressed files
+*.zip
 
-# Dependencies
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-.env.*
+# Logs
+*.log
 
-# Coverage
-coverage/
-htmlcov/
-*.coverage
-
-# Distribution and build
-dist/
-build/
-target/
+# Temp files
+*.tmp
+*.swp
 ```
