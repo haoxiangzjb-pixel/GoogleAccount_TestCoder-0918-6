@@ -1,19 +1,31 @@
 ```
-# Compiled files
-*.pl~
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+
+# Dependencies
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
-*.tmp
 *.log
-
-# Editor/IDE files
+*.tmp
 *.swp
-*.swo
-.vscode/
-.idea/
 
 # Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Distribution and build directories
+dist/
+build/
+target/
 ```
