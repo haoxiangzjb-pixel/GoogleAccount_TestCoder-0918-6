@@ -1,25 +1,4 @@
 ```
-# Compiled and build artifacts
-*.ji
-*.o
-*.obj
-*.out
-
-# Dependencies
-.julia/
-*.jl.cov
-*.jl.mem
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.julia_scratch/
+# GraphQL files - preserving source files
+# Note: .graphql files are source code and should not be ignored
 ```
