@@ -1,5 +1,5 @@
 ```
-# Temporary HTML files
-*.html
-!form.html
+# CI/CD
+.gitlab-ci.yml
+test-*.yml
 ```
