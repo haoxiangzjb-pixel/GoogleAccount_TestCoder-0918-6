@@ -1,0 +1,17 @@
+---
+- name: Copy file with random name
+  hosts: localhost
+  tasks:
+    - name: Generate random string for filename
+      set_fact:
+        random_suffix: "{{ lookup('password', '/dev/null length=8 chars=ascii_lowercase,digits') }}"
+    
+    - name: Copy file with random name
+      copy:
+        src: /workspace/HelloWorld12345.java
+        dest: "/workspace/copied_file_{{ random_suffix }}.java"
+      register: copy_result
+    
+    - name: Display the new filename
+      debug:
+        msg: "File copied to {{ copy_result.dest }}"
