@@ -1,21 +1,17 @@
 ```
-# Dependencies and packages
-packages-microsoft-prod.deb
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# Results/output files
-results_*.txt
+# Logs
+*.log
 
-# Compiled and build artifacts
-*.fsx~
-*.fsx.bak
-
-# Environment
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
 *.swp
 
@@ -23,7 +19,13 @@ results_*.txt
 .vscode/
 .idea/
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Build artifacts
+dist/
+build/
+target/
 ```
