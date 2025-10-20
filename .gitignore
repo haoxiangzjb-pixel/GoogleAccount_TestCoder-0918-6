@@ -1,1 +1,32 @@
-Nothing should be ignored in this case, as the only added file is a source code file (.adb) without any build artifacts, dependencies, or temporary files in the changes.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+.Rproj.user/
+.Rhistory
+.Rdata
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# R specific
+*.RData
+*.Rhistory
+.Rproj.user/
+```
