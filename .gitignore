@@ -1,5 +1,58 @@
 ```
-# CI/CD
-.gitlab-ci.yml
-test-*.yml
+# Compiled and build artifacts
+*.o
+*.obj
+*.ali
+*.ao
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Build directories
+build/
+dist/
+*.egg
+*.egg-info/
+.installed.cfg
+*.egg-info/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.
+*.env
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 ```
