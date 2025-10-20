@@ -1,13 +1,8 @@
 ```
-# Temporary files
-*.tmp
-*.temp
-*~
+# Temp files
+*.txt
+!*.txt
 
-# YAML temporary files
-*.yml.swp
-*.yaml.swp
-
-# Remove the specific temp file pattern
-tmp.*
+# The processes_*.txt file appears to be a temporary output file
+processes_*.txt
 ```
