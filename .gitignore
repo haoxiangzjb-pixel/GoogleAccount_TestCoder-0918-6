@@ -1,18 +1,28 @@
 ```
-# Crystal build artifacts
-*.cr
-
-# Temp files
-*.tmp
-*.temp
-
-# Logs
-*.log
+# Docker-related
+*.dockerignore
+.dockerenv
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Logs
+*.log
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
 # Editors
 .vscode/
@@ -20,8 +30,7 @@
 *.swp
 *.swo
 
-# Dependencies
-lib/
-deps/
-.crystal/
+# System
+.DS_Store
+Thumbs.db
 ```
