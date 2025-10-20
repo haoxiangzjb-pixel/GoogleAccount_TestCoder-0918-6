@@ -1,41 +1,23 @@
 ```
-# Compiled files
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sib~
-*.bc
-*.o
+#Julia installation
+julia-*/
+julia-*.tar.gz
 
-# Build artifacts
-.build/
-DerivedData/
-*.app/
-*.framework/
-*.dylib
-*.so
+#Compiled Julia files
+*.ji
 
-# Dependencies
-Pods/
-Carthage/
-.swiftPM/
+#Julia package manager
+.julia/
 
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
+#Temp files
 *.tmp
+*.swp
 
-# Logs
+#Logs
 *.log
 
-# System files
+#System files
 .DS_Store
 Thumbs.db
-
-# Environment
-.env
-.env.local
-*.env.*
 ```
+julia-1.9.4-linux-x86_64.tar.gz.1
