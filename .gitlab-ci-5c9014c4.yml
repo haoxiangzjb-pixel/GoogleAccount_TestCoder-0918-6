@@ -1,0 +1,13 @@
+test:
+  stage: test
+  script:
+    - echo "Running tests..."
+    - # Add your test command here, for example:
+    # - npm test
+    # - pytest
+    # - ./gradlew test
+  artifacts:
+    when: always
+    paths:
+      - test-results.xml  # Adjust path to your test results file
+    expire_in: 1 week
