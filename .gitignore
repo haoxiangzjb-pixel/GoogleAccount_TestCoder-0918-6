@@ -38,29 +38,20 @@ target/
 *.swp
 *.swo
 *.log
+*.env.*
+.env
+.env.local
 .coverage
 coverage/
 htmlcov/
 .mypy_cache/
 .pytest_cache/
-#Dependencies
+__pycache__/
 node_modules/
 venv/
 .venv/
-__pycache__/
-.julia/
 .julia-*/
-.julia-*
-.julia/
-julia-*/
-zig*/
-#Environment files
-.env
-.env.local
-.env.*
-#Editors and IDEs
+.zig*/
+.gradle/
 .vscode/
 .idea/
-#System files
-.DS_Store
-Thumbs.db
