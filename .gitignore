@@ -1,50 +1,56 @@
-```typescript
-# TypeScript build artifacts
-*.js
-*.js.map
-*.tsbuildinfo
-
-# Compiled JavaScript files (if any)
-*.js
-
-# Dependency directories
-node_modules/
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Logs
-*.log
-
-# Coverage and test results
-coverage/
-htmlcov/
-.nyc_output/
-*.lcov
-
-# Build outputs
-dist/
-build/
-out/
-lib/
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Other common ignores
-*.tar
+# Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 *.zip
 *.gz
-*.rar
+*.tar
+*.tgz
+*.bz2
+*.xz
 *.7z
-```
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+*.log
+*.tmp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+.coverage
+coverage/
+htmlcov/
+dist/
+build/
+target/
+.mypy_cache/
+.pytest_cache/
+__pycache__/
+venv/
+.venv/
+node_modules/
+.julia/
+julia-*/
+zig*/
+.gradle/
+.vscode/
+.idea/
