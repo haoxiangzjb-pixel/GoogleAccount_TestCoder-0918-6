@@ -1,39 +1,16 @@
-```
-# Compiled Python files
-*.pyc
-__pycache__/
-
-# Virtual environments
-venv/
-.venv/
-env/
-
-# Logs
+node_modules/
+.pycache/
+dist/
+build/
+.coverage
+htmlcov/
+coverage/
 *.log
-
-# Temporary files
 *.tmp
 *.swp
-
-# Environment files
+*.swo
 .env
 .env.local
-*.env.*
-
-# Editors
+.env.
 .vscode/
 .idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python cache
-.mypy_cache/
-.pytest_cache/
-```
