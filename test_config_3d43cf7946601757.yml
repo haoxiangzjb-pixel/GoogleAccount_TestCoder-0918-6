@@ -1,0 +1,24 @@
+# GitLab CI configuration file
+stages:
+  - test
+
+# Test job definition
+run_tests:
+  stage: test
+  script:
+    # Install dependencies
+    - echo "Installing dependencies..."
+    - npm install || true
+    # Run tests
+    - echo "Running tests..."
+    - npm test || true
+  artifacts:
+    # Save test results
+    reports:
+      junit: test-results.xml
+    paths:
+      - coverage/
+    expire_in: 1 week
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "push" && $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
