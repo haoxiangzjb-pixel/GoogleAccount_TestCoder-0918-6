@@ -1,84 +1,13 @@
-```
-# Zig build artifacts
-zig-cache/
-zig-out/
-
-# Dependencies
-.zig/
-zig-*/
-
-# Compiled files
+#Compiled and build artifacts
+*.pyc
+*.class
 *.o
 *.obj
-*.out
 *.exe
 *.dll
 *.so
 *.a
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python (if applicable)
-__pycache__/
-*.pyc
-*.pyo
-.Python
-*.pyd
-*.egg-info/
-.eggs/
-.venv/
-venv/
-.mypy_cache/
-.pytest_cache/
-.tox/
-
-# Node.js (if applicable)
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-.npm/
-.npx/
-
-# Java/Gradle (if applicable)
-target/
-.gradle/
-build/
-*.class
-*.jar
-*.war
-*.ear
-
-# Go (if applicable)
-*.exe
-*.dll
-*.so
-*.dylib
-
-# Compressed files
+*.out
 *.zip
 *.gz
 *.tar
@@ -101,4 +30,32 @@ build/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+*.log
+*.tmp
+*.swp
+*.swo
+*.env.*
+*.env
+.DS_Store
+Thumbs.db
+
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+
+#Editors and IDEs
+.vscode/
+.idea/
+
+#Coverage and test reports
+coverage/
+htmlcov/
+.coverage
