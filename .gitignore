@@ -1,3 +1,14 @@
-(ansible_task_XD0odm.yml is a source/config file, so no ignores needed)
+# Generated files
+"student_$(date
+"student_info_$(date
+*.xml
 
-(empty - output nothing)
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
