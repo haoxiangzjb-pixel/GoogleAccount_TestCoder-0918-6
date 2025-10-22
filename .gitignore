@@ -1,41 +1,4 @@
 ```
-# Compiled files
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sib~
-*.bc
-*.o
-
-# Build artifacts
-.build/
-DerivedData/
-*.app/
-*.framework/
-*.dylib
-*.so
-
-# Dependencies
-Pods/
-Carthage/
-.swiftPM/
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Logs
-*.log
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Environment
-.env
-.env.local
-*.env.*
+#Temporary files
+*.v
 ```
