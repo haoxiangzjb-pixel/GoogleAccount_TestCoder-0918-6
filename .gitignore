@@ -1,65 +1,38 @@
-```
-# Dependencies
-node_modules/
-
-# Logs
+# Ruby-specific ignores
+*.gem
+*.rbc
+.ruby-version
+.bundle/
+config/application.yml
+config/database.yml
+log/
+tmp/
+*.pid
+*.sock
+*.lock
+# Logs and temp files
 *.log
-
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
 # Environment
 .env
 .env.local
-.env.
-
-# Package manager
-package-lock.json
-yarn.lock
-pnpm-lock.yaml
-
-# IDE
-.vscode/
-.idea/
-
-# OS generated
+.env.*
+# Build artifacts
+pkg/
+*.gemspec
+# Tests
+test/tmp/
+test/logs/
+# Git
+.gitignore
+# OS
 .DS_Store
 Thumbs.db
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.pytest_cache/
-.mypy_cache/
-
-# Build outputs
-dist/
-build/
-*.out
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-
-# Compressed files
+# Common compressed files
 *.zip
 *.gz
 *.tar
@@ -82,154 +55,3 @@ build/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Java
-*.class
-*.jar
-*.war
-*.ear
-target/
-.gradle/
-build/
-
-# Go
-*.exe
-*.dll
-*.so
-*.dylib
-
-# C/C++
-*.o
-*.a
-*.obj
-*.out
-
-# Node.js
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Ruby
-*.gem
-*.rbc
-.bundle/
-.coverage
-.rspec
-test.rbx
-spec/reports/
-spec/examples.txt
-src/spec/
-cucumber.yml
-*.rerun
-.rakeTasks
-
-# Rust
-target/
-Cargo.lock
-
-# .NET
-*.user
-*.suo
-*.pdb
-[Bb]in/
-[Oo]bj/
-[Dd]ebug/
-[Rr]elease/
-packages/
-*.nupkg
-[TestRr]esults/
-*.testlog
-.vs/
-
-# Android
-*.apk
-*.aab
-*.ap_
-build/
-.gradle/
-local.properties
-captures/
-
-# iOS
-*.ipa
-*.app
-*.xcodeproj/
-*.xcworkspace/
-*.xcuserstate
-*.xccheckout
-*.playground/
-DerivedData/
-*.hmap
-*.gcm
-
-# Julia
-julia-*/
-
-# Zig
-zig*/
-
-# Web
-public/
-assets/
-*.min.js
-*.min.css
-
-# Documentation
-docs/_build/
-*.rst~
-
-# Testing
-.nyc_output/
-coverage/
-*.lcov
-*.profdata
-*.profraw
-
-# Database
-*.db
-*.db-journal
-*.sqlite
-*.sqlite3
-
-# Configuration
-config/
-secrets/
-*.key
-*.pem
-*.crt
-*.cert
-*.p12
-*.pfx
-
-# Cache
-.cache/
-*.cache
-*.swp
-*.swo
-
-# Temporary
-tmp/
-temp/
-.DS_Store
-Thumbs.db
-ehthumbs.db
-Icon?
-.Spotlight-V100
-.Trashes
-*.DS_Store
-.DS_Store?
-._*
-.SHLX
-.SynologyWorkingDirectory
-.AppleDouble
-.LSOverride
-Icon
-**/.AppleDouble/**
-**/.DS_Store**
-**/.DS_Store?**
-**/.folder**
-**/.Spotlight-V100**
-**/.Trashes**
-**/ehthumbs.db**
-**/Thumbs.db**
-```
