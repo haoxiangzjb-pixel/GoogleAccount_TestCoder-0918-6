@@ -1,19 +1,2 @@
 ```
-# Compiled files
-*.pl~
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Editor/IDE files
-*.swp
-*.swo
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
 ```
