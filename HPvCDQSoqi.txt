@@ -1,0 +1,9 @@
+Zig struct for Point:
+const Point = struct {
+    x: f32,
+    y: f32,
+};
+
+Example instance:
+const point = Point{ .x = 3.5, .y = 7.2 };
+Generated on: Wed Oct 22 08:13:57 UTC 2025
