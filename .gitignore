@@ -1,11 +1,11 @@
-# Shell scripts
-*.sh
-
+# Terraform files
+*.tfstate
+*.tfstate.backup
+.terraform/
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
 # Editors
 .vscode/
 .idea/
