@@ -1,3 +1,63 @@
-(random_script_95b3af44.groovy is a source code file, so it should not be added to .gitignore)
+# Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+*.log
+*.tmp
+*.swp
+*.swo
+*.env
+*.env.local
+*.env.*
+.DS_Store
+Thumbs.db
+coverage/
+htmlcov/
+.coverage
 
-(empty)
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+# Editors and IDEs
+.vscode/
+.idea/
+
+# Generated files from thrift
+product_*.thrift
