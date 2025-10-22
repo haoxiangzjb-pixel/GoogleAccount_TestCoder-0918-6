@@ -1,0 +1,12 @@
+2023-10-22 10:00:01 INFO Application started
+2023-10-22 10:00:05 DEBUG Processing request
+2023-10-22 10:00:10 ERROR Database connection failed
+2023-10-22 10:00:15 INFO Retrying connection
+2023-10-22 10:00:20 ERROR Database timeout
+2023-10-22 10:00:25 WARNING Low memory
+2023-10-22 10:00:30 FATAL System crash
+2023-10-22 10:00:35 ERROR Failed to handle request
+2023-10-22 10:00:40 DEBUG Memory usage: 80%
+2023-10-22 10:00:45 CRITICAL Security breach detected
+2023-10-22 10:00:50 ERROR Unable to recover
+2023-10-22 10:00:55 INFO Application terminated
