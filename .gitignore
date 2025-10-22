@@ -1,1 +1,13 @@
-Nothing should be ignored based on the provided file changes. The added file `apache_install.pp` appears to be a Puppet manifest file (source code), which should not be ignored according to rule #7. Since there are no build artifacts, dependencies, or temp files in the changes, no .gitignore rules are needed.
+# Office VBA files
+*.vba
+*.tmp
+*.log
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+.env
+.env.local
+.env.*
+.vscode/
+.idea/
