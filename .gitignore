@@ -1,23 +1,22 @@
-```
-#Julia installation
-julia-*/
-julia-*.tar.gz
-
-#Compiled Julia files
-*.ji
-
-#Julia package manager
-.julia/
-
-#Temp files
+#Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
+#Dependencies
+.venv/
+venv/
+node_modules/
+#Logs and temp files
+*.log
 *.tmp
 *.swp
-
-#Logs
-*.log
-
-#System files
-.DS_Store
-Thumbs.db
-```
-julia-1.9.4-linux-x86_64.tar.gz.1
+#Environment
+.env
+.env.local
+.env.
+#Editors
+.vscode/
+.idea/
