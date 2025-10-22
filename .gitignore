@@ -1,1 +1,29 @@
-Nothing should be ignored since only a source code file (.scala) was added without any build artifacts, dependencies, or temporary files.
+```gitignore
+# Compiled and build artifacts
+*.pyc
+pycache/
+*.o
+*.obj
+dist/
+build/
+# Dependencies
+.venv/
+venv/
+node_modules/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+*.log.*
+# Environment
+.env
+.env.local
+.env.*
+# Editors
+.vscode/
+.idea/
+# System files
+.DS_Store
+Thumbs.db
+```
