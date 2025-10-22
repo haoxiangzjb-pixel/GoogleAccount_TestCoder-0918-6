@@ -1,54 +1,44 @@
-```
-# Machine learning model files
-*.ml
-
 # Compiled and build artifacts
 *.pyc
 __pycache__/
 *.o
 *.obj
-*.class
 *.exe
 *.dll
 *.so
 *.a
 *.out
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
+*.class
+*.jar
 dist/
 build/
-
-# Logs and temp files
+target/
 *.log
 *.tmp
 *.swp
 *.swo
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
+*.log
+*.env
+*.env.local
+*.env.*
+# Editors and IDEs
 .vscode/
 .idea/
-
+# Dependency directories
+.venv/
+venv/
+node_modules/
+.julia/
+julia-*/
+zig*/
 # System files
 .DS_Store
 Thumbs.db
-
-# Coverage
+# Coverage and test artifacts
 coverage/
 htmlcov/
+.cov
 .coverage
-
 # Compressed files
 *.zip
 *.gz
@@ -72,4 +62,3 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
