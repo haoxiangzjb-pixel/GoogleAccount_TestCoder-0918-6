@@ -1,4 +1,10 @@
-#Compiled and build artifacts
+# Environment and build artifacts
+.env
+.env.local
+.env.*
+*.env.*
+
+# Compiled and binary files
 *.pyc
 *.class
 *.o
@@ -8,6 +14,37 @@
 *.so
 *.a
 *.out
+*.swp
+*.swo
+*.log
+*.tmp
+
+# Dependency directories
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage and test reports
+coverage/
+htmlcov/
+.coverage
+
+# Common compressed files
 *.zip
 *.gz
 *.tar
@@ -30,32 +67,3 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-dist/
-build/
-target/
-.mypy_cache/
-.pytest_cache/
-coverage/
-htmlcov/
-.coverage
-
-#Dependencies
-node_modules/
-venv/
-.venv/
-julia-*/
-zig*/
-.gradle/
-
-#Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-*.log
-*.tmp
-
-#Environment files
-.env
-.env.local
-.env.*
