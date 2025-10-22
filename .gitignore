@@ -1,68 +1,23 @@
-```
-# Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-*.zip
-*.tar
-*.gz
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
-# Dependencies
-.gradle/
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-build/
-dist/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
+# OCaml build artifacts
+*.cmi
+*.cmo
+*.cmx
+*.o
+*.a
+*.so
+*.out
+*.exe
+# Build directories
+_build/
+ _tags
+# Editor files
 .vscode/
 .idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Temporary files
-temp.kt
-```
+*.swp
+*.swo
+*.log
+*.tmp
+# Environment files
+.env
+.env.local
+.env.*
