@@ -34,8 +34,6 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-.DS_Store
-Thumbs.db
 
 #Dependencies
 node_modules/
@@ -49,11 +47,22 @@ build/
 target/
 .gradle/
 
-#Editors and IDEs
+#Editors and IDE
 .vscode/
 .idea/
+*.log
+*.tmp
 
 #Environment files
 .env
 .env.local
 .env.*
+
+#System files
+.DS_Store
+Thumbs.db
+
+#Coverage and test reports
+coverage/
+htmlcov/
+.coverage
