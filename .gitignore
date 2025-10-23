@@ -1,38 +1,13 @@
-# Ruby-specific ignores
-*.gem
-*.rbc
-.ruby-version
-.bundle/
-config/application.yml
-config/database.yml
-log/
-tmp/
-*.pid
-*.sock
-*.lock
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Editors
-.vscode/
-.idea/
-# Environment
-.env
-.env.local
-.env.*
-# Build artifacts
-pkg/
-*.gemspec
-# Tests
-test/tmp/
-test/logs/
-# Git
-.gitignore
-# OS
-.DS_Store
-Thumbs.db
-# Common compressed files
+#Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 *.zip
 *.gz
 *.tar
@@ -55,3 +30,33 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+#Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
+
+#Environment files
+.env
+.env.local
+.env.*
+
+#Coverage and test output
+coverage/
+htmlcov/
+.coverage
