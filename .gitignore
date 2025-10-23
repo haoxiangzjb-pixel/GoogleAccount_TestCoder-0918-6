@@ -8,6 +8,10 @@
 *.so
 *.a
 *.out
+*.log
+*.tmp
+*.swp
+*.swo
 *.zip
 *.gz
 *.tar
@@ -43,20 +47,21 @@ build/
 target/
 .gradle/
 
-#Logs and temp files
+#Editors and IDEs
+.vscode/
+.idea/
 *.log
 *.tmp
-*.swp
-*.swo
 
 #Environment files
 .env
 .env.local
 .env.*
 
-#Editors and IDEs
-.vscode/
-.idea/
+#Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
 
 #System files
 .DS_Store
