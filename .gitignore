@@ -1,41 +1,62 @@
-```powershell
-# PowerShell related
-*.ps1xml
-*.psc1
-*.psd1
-*.psm1
-*.pssc
-*.psrc
-*.clixml
-*.diagspec
-*.log
-*.tmp
-*.temp
+#Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# Environment and config
-.env
-.env.local
-*.env.*
+#Dependencies
+.venv/
+venv/
+node_modules/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
-# System files
-Thumbs.db
-.DS_Store
-Desktop.ini
-
-# Editor/IDE files
+#Editors and IDEs
 .vscode/
 .idea/
 *.swp
 *.swo
-
-# Build/Output directories
-build/
-dist/
-out/
-target/
-bin/
-obj/
-
-# Logs
 *.log
-```
+*.tmp
+
+#Environment files
+.env
+.env.local
+.env.*
+
+#Coverage and test reports
+coverage/
+htmlcov/
+.coverage
