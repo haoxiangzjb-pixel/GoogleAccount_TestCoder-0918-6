@@ -1,4 +1,7 @@
 ```
-# Workflow files
-test-workflow.yml
+# VBA files are source code - don't ignore them
+# random_name.txt appears to be a data/config file - don't ignore it
+
+# No build artifacts, dependencies, or temp files detected in changes
+# Only source files (.vba) and a text file (random_name.txt) were added
 ```
