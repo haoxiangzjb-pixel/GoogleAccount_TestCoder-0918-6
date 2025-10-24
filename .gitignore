@@ -1,4 +1,31 @@
 ```
-# Perl script files (likely temporary or generated)
-*.pl
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.out
+
+# Dependencies
+*.m~
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# MATLAB specific
+*.fig
+*.mat
+*.m~
 ```
