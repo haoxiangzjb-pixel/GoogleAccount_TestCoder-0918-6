@@ -1,12 +1,14 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Shell script artifacts
+*.sh~
 
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
 *.swp
+*.swo
+
+# Logs
+*.log
 
 # Environment
 .env
@@ -21,11 +23,43 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage*
+.pytest_cache/
+.mypy_cache/
+
+# Build results
+build/
+.sass-cache/
+connect.lock
+coverage.xml
+*.gcov
+*.lcov
+coverage/
+*.out
+
 # Compressed files
 *.zip
+*.tar.gz
+*.tar.bz2
+*.tar.xz
 *.gz
-*.tar
-*.tgz
 *.bz2
 *.xz
 *.7z
@@ -40,8 +74,4 @@ Thumbs.db
 *.Z
 *.lz
 *.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
