@@ -1,22 +1,43 @@
-#Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-dist/
-build/
-#Dependencies
-.venv/
-venv/
-node_modules/
-#Logs and temp files
-*.log
+```
+# SQL query files - assuming this might generate temporary/query files
+*.sql
+
+# If there are any compiled/query cache files
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
 *.tmp
-*.swp
-#Environment
+*.temp
+
+# Logs
+*.log
+
+# Environment files (if any exist)
 .env
 .env.local
-.env.
-#Editors
+*.env.*
+
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Build/dist directories (if any)
+dist/
+build/
+target/
+
+# Dependency directories (if any)
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
+Thumbs.db
+```
