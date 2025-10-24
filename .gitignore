@@ -1,34 +1,120 @@
 ```
-# Compiled and build artifacts
-*.tsbuildinfo
-*.js
-*.js.map
-*.d.ts
-
-# Dependencies
-node_modules/
+# Compiled files
+*.class
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
 
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage*
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.DS_Store
+Thumbs.db
+
+# Scala
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar
+*.tar.gz
+.libs
+lib_managed
+src_managed
+target/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Environment specific
+.env
+.env.local
+*.env.*
+config.env
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+.settings/
+.project
+.classpath
+```
+
+Wait, I need to reconsider this. The input shows Scala files (.scala) and compiled Java/Scala classes (.class), so I should focus on Scala-specific ignores. Let me revise:
+
+```
+# Compiled files
+*.class
+
+# Scala
+target/
+lib_managed/
+src_managed/
+*.jar
+*.war
+*.ear
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Logs
+*.log
 
 # Coverage
 coverage/
 htmlcov/
-*.coverage
-
-# Distribution and build
-dist/
-build/
-target/
+.coverage
 ```
