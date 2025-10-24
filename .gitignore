@@ -1,13 +1,23 @@
-# Office VBA files
-*.vba
-*.tmp
-*.log
-*.swp
-*.swo
-.DS_Store
-Thumbs.db
+```
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment
 .env
 .env.local
-.env.*
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+```
