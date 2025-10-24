@@ -1,5 +1,16 @@
-(server_hello.go is a source file, and there are no build artifacts, dependencies, or temporary files in the changes)
+```
+# Shell script artifacts
+*.sh.swp
+*.sh~
+*.tmp
 
-```go
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
+# Environment
+.env
+.env.local
+.env.*
 ```
