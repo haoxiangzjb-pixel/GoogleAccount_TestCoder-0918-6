@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.cr
-```
+Nothing should be ignored based on the provided file changes. The added file `pA56PLdB6qBbiGGT.groovy` is a source code file that doesn't match any common ignore patterns, and there are no build artifacts, dependencies, or temporary files in the changes.
