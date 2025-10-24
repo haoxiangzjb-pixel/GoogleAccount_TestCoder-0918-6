@@ -1,1 +1,37 @@
-(empty)
+```
+# VBA/Excel related build artifacts
+*.pyc
+__pycache__/
+
+# Generated VBA files (if they follow a pattern)
+*.vba
+*.bas
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.pyc
+__pycache__/
+
+# Build/dist directories
+dist/
+build/
+```
