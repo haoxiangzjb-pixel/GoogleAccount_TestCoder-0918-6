@@ -1,47 +1,5 @@
-```julia
-# Julia-specific ignores
-*.ji
-*.jl.cov
-*.jl.mem
-*.so
-*.dylib
-*.dll
+(person.rb is a source file, so no .gitignore content is needed)
 
-# Build artifacts
-build/
-dist/
-*.o
-*.a
-*.so
-*.dylib
-*.dll
+```ruby
 
-# Dependencies
-.julia/
-deps/
-test/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Temp files
-*.tmp
-Thumbs.db
-.DS_Store
 ```
