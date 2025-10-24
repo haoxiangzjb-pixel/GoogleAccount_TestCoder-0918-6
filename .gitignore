@@ -1,1 +1,1 @@
-Nothing should be ignored in this case, as the added files are source code files (.py and .ps1) which are not build artifacts, dependencies, or temporary files.
+(todo-list-component.js is a source file, so no .gitignore rules needed)
