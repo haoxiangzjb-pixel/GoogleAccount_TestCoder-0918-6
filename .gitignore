@@ -1,4 +1,4 @@
 ```
-# Kubernetes deployment files
-nodejs-deployment-*.yaml
+__pycache__/
+*.pyc
 ```
