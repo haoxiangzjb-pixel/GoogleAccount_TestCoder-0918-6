@@ -1,20 +1,10 @@
 ```
-# Compiled and build artifacts
-*.fsx~
-*.fsi~
-*.dll
-*.exe
-*.o
-*.obj
-*.out
+# Environment files
+.env
+.env.local
+*.env.*
 
-# Dependencies
-.paket/
-packages/
-bin/
-obj/
-
-# Logs and temp files
+# Logs and temporary files
 *.log
 *.tmp
 *.swp
@@ -23,6 +13,31 @@ obj/
 .vscode/
 .idea/
 
-# F# specific
-__pycache__/
+# System files
+.DS_Store
+Thumbs.db
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
