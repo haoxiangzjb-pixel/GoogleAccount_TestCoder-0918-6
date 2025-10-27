@@ -1,5 +1,34 @@
-(button-style-7294.css is a source file, not a build artifact or temporary file, so no .gitignore rules needed)
+```
+# Compiled files
+*.m~
+*.oct
+*.o
+*.obj
 
-```css
+# MATLAB/Octave specific
+*.fig
+*.mat
+*.mex*
+*.mum
+*.p
+*.prj
+*.scc
+*.slx
+*.xvc
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
