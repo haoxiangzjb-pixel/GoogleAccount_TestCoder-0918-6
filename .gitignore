@@ -1,1 +1,5 @@
-(document_2638.tex is a source file, not a build artifact or dependency, so no .gitignore rules needed)
+```
+# Generated rules based on file changes
+*.ts
+
+```
