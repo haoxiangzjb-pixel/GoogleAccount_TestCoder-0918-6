@@ -1,15 +1,3 @@
-```
-# SQL query files - assuming these might be generated or temporary
-*.sql
+(restart_service_playbook.yml is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
 
-# If these are specific to a database environment, you might want to ignore them
-# But since they appear to be query files, they're likely source code and should be versioned
-# Removing SQL files from ignore as they appear to be source files
-
-# No other build artifacts, dependencies, or temp files detected in changes
-# Only .sql files added, which are likely source code
-```
-
-Wait, let me reconsider. The files `query_users_over_18.sql` and `s5nya8rt.sql` appear to be SQL query files, which are source code files. Since there are no build artifacts, dependency directories, or temporary files in the changes, and only source files are present, no additional ignores are needed.
-
-(empty - output nothing)
+(empty — output nothing)
