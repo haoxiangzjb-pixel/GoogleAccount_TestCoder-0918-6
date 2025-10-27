@@ -1,64 +1,21 @@
-# Compiled and build artifacts
-*.pyc
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-*.log
+```
+# Temporary and backup files
 *.tmp
+*.bak
 *.swp
 *.swo
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-.coverage
-coverage/
-htmlcov/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
+# Shell script backups
+*.sh~
 
-# Editors and IDEs
-.vscode/
-.idea/
-
-# Environment files
+# Environment and config
 .env
 .env.local
-.env.*
+*.env.*
 
-# System files
-.DS_Store
-Thumbs.db
+# Logs
+*.log
+
+# Backup files
+backup_*
+```
