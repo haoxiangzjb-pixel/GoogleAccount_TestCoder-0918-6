@@ -1,67 +1,49 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.ali
+# R-specific ignores
+.Rhistory
+.RData
+.Rproj.user/
+.Rprofile
+*.Rproj
+*.RData
+*.Rds
+*.rds
+*.Rout
+*.Rout.save
+*.Rapp.history
+*.Rbuildignore
+*.Renviron
+*.Rinstignore
+*.Rlibs
+*.Rproj
+*.Rproj.user/
+*.Rhistory
+*.RData
+*.Rds
+*.rds
+*.Rout
+*.Rout.save
+*.Rapp.history
+*.Rbuildignore
+*.Renviron
+*.Rinstignore
+*.Rlibs
 
 # Dependencies
-*.so
-*.dll
-*.a
-*.lib
+.Rprofile
+.Renviron
 
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
+*.temp
 *.swp
+*~
 
-# Editors
-.vscode/
-.idea/
-
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
-
-# Distribution artifacts
-dist/
-build/
-*.tar.gz
-*.zip
-
-# Virtual environments
-venv/
-.venv/
-env/
-.ENV
+# Logs
+*.log
 
 # Environment files
 .env
 .env.local
-.env.*
-
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-
-# MyPy
-.mypy_cache/
-.dmypy.json
-dmypy.json
-
-# PyTest
-.pytest_cache/
-
-# Git
-.git/
-
-# OS generated files
-.DS_Store
-Thumbs.db
+*.env.*
 ```
