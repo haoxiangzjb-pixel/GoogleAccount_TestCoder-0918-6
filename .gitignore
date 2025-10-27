@@ -1,5 +1,28 @@
-.tmp
+```
+# Compiled and build artifacts
+*.fsx~
+*.fsi~
+*.dll
+*.exe
+*.o
+*.obj
+*.out
+
+# Dependencies
+.paket/
+packages/
+bin/
+obj/
+
+# Logs and temp files
+*.log
+*.tmp
 *.swp
-*.swo
+
+# Editors
 .vscode/
 .idea/
+
+# F# specific
+__pycache__/
+```
