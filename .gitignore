@@ -1,13 +1,54 @@
-#Compiled and build artifacts
+```
+# Dependencies
+node_modules/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Build artifacts
+dist/
+build/
+*.js.map
+*.min.js
+
+# Python artifacts (if any Python files exist)
+__pycache__/
 *.pyc
+*.pyo
+*.pyd
+.Python
+
+# Java artifacts (if any Java files exist)
 *.class
+*.jar
+*.war
+*.ear
+target/
+.gradle/
+build/
+
+# C/C++ artifacts (if any C/C++ files exist)
 *.o
 *.obj
-*.exe
-*.dll
-*.so
 *.a
+*.so
+*.dll
+*.exe
 *.out
+
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -30,37 +71,4 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-#Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-
-#Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-*.log
-*.tmp
-
-#Environment files
-.env
-.env.local
-.env.*
-
-#System files
-.DS_Store
-Thumbs.db
-
-#Coverage and test reports
-coverage/
-htmlcov/
-.coverage
+```
