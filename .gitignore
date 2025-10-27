@@ -1,3 +1,4 @@
-```
-*.proto
+```toml
+# Configuration
+app_config.toml
 ```
