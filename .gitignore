@@ -1,1 +1,22 @@
-Nothing should be ignored since the added file 'vba_sum_function_284739.bas' is a source code file and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Compiled Java class files
+*.class
+
+# Dependencies
+*.jar
+lib/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+```
