@@ -1,23 +1,5 @@
+(book.xml is a source/config file, so no ignores needed)
+
+```text
+
 ```
-#Julia installation
-julia-*/
-julia-*.tar.gz
-
-#Compiled Julia files
-*.ji
-
-#Julia package manager
-.julia/
-
-#Temp files
-*.tmp
-*.swp
-
-#Logs
-*.log
-
-#System files
-.DS_Store
-Thumbs.db
-```
-julia-1.9.4-linux-x86_64.tar.gz.1
