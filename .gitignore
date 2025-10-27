@@ -1,46 +1,4 @@
-```bash
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.out
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
 ```
-
-Wait, let me reconsider the input. The added files are shell scripts (`GzH5Pi2445.sh`, `disk_usage_check.sh`), which are source code files, not build artifacts or dependencies. Since only source files are present and no build artifacts, dependencies, or temp files, the output should be empty.
-
-```bash
-
+# Configuration files
+*.hcl
 ```
