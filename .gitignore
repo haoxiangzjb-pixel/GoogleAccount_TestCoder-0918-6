@@ -1,5 +1,31 @@
-.tmp
+```
+# Zig build artifacts and dependencies
+zig-*/
+*.zig
+
+# Compressed files
+*.tar.xz
+*.gz
+*.zip
+
+# Data files
+*.dat
+
+# Logs and temp files
+*.log
+*.tmp
 *.swp
-*.swo
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
 .vscode/
 .idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
