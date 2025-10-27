@@ -1,0 +1,6 @@
+Here are some email addresses in a text file:
+- admin@website.net
+- user123@domain.co.uk
+- contact@business.org
+- feedback+form@company.com
+- info@my-organization.gov
