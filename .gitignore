@@ -1,1 +1,51 @@
-Nothing should be ignored based on the provided file changes. The added file '4QQIR3sM4ngX.groovy' is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.out
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Distribution / packaging
+dist/
+build/
+*.egg
+*.egg-info/
+*.whl
+MANIFEST
+
+# Python
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.sqlite3
+
+# System files
+.DS_Store
+Thumbs.db
+```
