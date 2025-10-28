@@ -1,3 +1,22 @@
-Nothing should be ignored in this case, as the added files are both Haskell source files (.hs) which are source code files that should be tracked in version control. There are no build artifacts, dependency directories, or temporary files in the change list that would warrant adding ignore rules.
+```
+# Compiled and build artifacts
+*.pl~
 
-Output: (empty - output nothing)
+# Logs and temp files
+*.tmp
+*.swp
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Backup files
+*~
+\#*\#
+```
