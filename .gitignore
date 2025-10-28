@@ -1,4 +1,5 @@
 ```
-# Compiled and build artifacts
-*.cr
+# SQL query files - assuming this is a data/config file
+# No build artifacts, dependencies, or temp files detected
+# Output remains empty as only source/config files are present
 ```
