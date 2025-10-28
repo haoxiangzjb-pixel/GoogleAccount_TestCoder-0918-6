@@ -1,24 +1,4 @@
 ```
-# System files
-Thumbs.db
-.DS_Store
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# PowerShell
-*.ps1
+# Compiled and build artifacts
+*.ex
 ```
