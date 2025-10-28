@@ -5,18 +5,14 @@
 *.out
 
 # Dependencies
-vendor/
+*.adb~
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
-
-# Environment
-.env
-.env.local
-*.env.*
 ```
