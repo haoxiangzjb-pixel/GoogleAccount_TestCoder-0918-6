@@ -1,4 +1,5 @@
 ```
-# Configuration files
-*.hcl
+# Temporary/perl files
+*.$$$
+*.sINlof
 ```
