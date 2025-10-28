@@ -1,4 +1,24 @@
 ```
 # Compiled and build artifacts
-*.cr
+*.csproj.user
+*.userosscache
+*.suo
+*.user
+*.aps
+*.ncb
+*.obj
+*.log
+[Bb]in/
+[Oo]bj/
+# Dependencies
+packages/
+# Environment
+.env
+.env.local
+.env.*
+# Editors
+.vs/
+.vscode/
+*.userprefs
+*.[Pp]ublish.xml
 ```
