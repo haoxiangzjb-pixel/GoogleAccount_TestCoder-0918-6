@@ -1,9 +1,32 @@
 ```
-# JSON files that might be temporary/api responses
-*.json
-!*.json  # But don't ignore all json files since they might be config/data files
+# Dependency directories
+zig-*/
+zig-install/
 
-# If these are temporary API response files, ignore them specifically
-api_response.json
-e32be97294e1bd3a.json
+# Compressed archives
+*.tar.xz
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+
+# Temporary directories
+temp_dir/
 ```
