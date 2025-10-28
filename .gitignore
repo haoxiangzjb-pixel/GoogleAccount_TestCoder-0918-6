@@ -1,6 +1,70 @@
 ```
-*.txt
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+*.m~
+*.mat
+*.fig
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# MATLAB specific
+*.fig
+*.mat
+*.m~
+```
+Wait, I need to reconsider. The added files are `.m` files which are MATLAB source files, not build artifacts. Let me correct this:
+
+```
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+*.m~
+*.mat
+*.fig
+
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# MATLAB specific
+*.fig
+*.mat
+*.m~
+```
+Actually, I need to reconsider again. The `.m` files in the change list are source files (MATLAB source files), so they shouldn't be ignored. The MATLAB-specific files like `.fig`, `.mat` would only be ignored if they appear in the change list as artifacts. Since only `.m` source files are present, and no build artifacts are explicitly shown in the change list, the correct output should be empty:
+
+```
 ```
