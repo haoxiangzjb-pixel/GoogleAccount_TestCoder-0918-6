@@ -1,50 +1,40 @@
-# Environment and configuration files
-.env
-.env.local
-.env.*
-
+```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.class
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
 *.out
-*.class
-*.jar
 
-# Dependencies and package directories
-node_modules/
-venv/
-.venv/
-julia-*/
-zig*/
-target/
-.gradle/
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# IDE and editor files
-.vscode/
-.idea/
-*.swp
-*.swo
+# Logs and temp files
 *.log
 *.tmp
+*.swp
 
-# Build and distribution directories
-dist/
-build/
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
 coverage/
 htmlcov/
 .coverage
 
-# System and OS files
+# System files
 .DS_Store
 Thumbs.db
 
-# Common compressed files
+# Compression
 *.zip
 *.gz
 *.tar
@@ -67,3 +57,4 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+```
