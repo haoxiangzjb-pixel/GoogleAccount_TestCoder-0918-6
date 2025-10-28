@@ -1,1 +1,6 @@
-(filterStrings_kotlin_function_12345.kt is a source code file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# GraphQL files - preserve existing rules if any
+# (no specific GraphQL ignores needed as these are source files)
+
+# Preserve any existing rules
+```
