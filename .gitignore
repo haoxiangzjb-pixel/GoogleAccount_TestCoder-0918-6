@@ -1,18 +1,1 @@
-```
-# Compiled and build artifacts
-*.pl~
-
-# Environment
-.env
-.env.local
-.env.
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-```
+(memory_check.sh is a shell script file, which is source code and should not be ignored)
