@@ -1,64 +1,26 @@
 ```
 # Compiled and build artifacts
+*.beam
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+ebin/
+_build/
 
 # Dependencies
-vendor/
-*.mod
-*.sum
+rebar3/
+erl_crash.dump
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Distribution artifacts
-dist/
-build/
-bin/
-target/
-
-# Compression files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Environment
+.env
+.env.local
+*.env.*
 ```
