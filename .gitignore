@@ -1,3 +1,31 @@
-```
+```typescript
+# TypeScript build artifacts
+*.js
+*.js.map
+*.tsbuildinfo
 
+# Compiled JavaScript
+*.js
+*.js.map
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Dependency directories
+node_modules/
+dist/
+build/
+coverage/
+.nyc_output/
 ```
