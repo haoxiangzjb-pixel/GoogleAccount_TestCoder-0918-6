@@ -1,5 +1,10 @@
-(person.rb is a source file, so no .gitignore content is needed)
+```
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-```ruby
-
+# Tests
+.pytest_cache/
 ```
