@@ -1,4 +1,5 @@
-```toml
-# Configuration
-app_config.toml
+```
+# Configuration files
+*.yml
+*.yaml
 ```
