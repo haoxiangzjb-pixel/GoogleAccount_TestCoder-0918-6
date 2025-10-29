@@ -1,35 +1,17 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-vendor/
-*.mod
-*.sum
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Process output files
+processes_*.txt
 
 # Environment
 .env
 .env.local
 *.env.*
 
+# Logs and temp files
+*.log
+*.tmp
+
 # Editors
 .vscode/
 .idea/
-
-# Build and distribution
-bin/
-target/
-dist/
-build/
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
