@@ -1,6 +1,8 @@
 ```
-# Shell script backup/swap files
-*.sh.swp
-*.sh.swo
+# Temp files
+*.tmp
+
+# Backup files
 *~
+Makefile_*
 ```
