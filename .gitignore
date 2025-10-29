@@ -1,27 +1,63 @@
-```perl
-# Perl-specific
-*.pl~
-
-# Temp files
-*.tmp
-*.swp
-*.swo
-
-# Logs
+```
+# Compiled and build artifacts
+*.vcd
+*.fst
 *.log
+*.tmp
 
-# Environment
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build directories
+build/
+dist/
+target/
+.DS_Store
+Thumbs.db
+
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editor files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS
-.DS_Store
-Thumbs.db
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compression files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
