@@ -1,32 +1,44 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.so
-*.dylib
-*.dll
-dist/
-build/
-target/
-.node_modules/
-# Dependencies
-node_modules/
+```bash
+# Temporary and backup scripts
+*.sh.swp
+*.sh~
+*.tmp
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# Environment
 .env
 .env.local
 .env.*
-# Logs and temp files
+
+# Logs
 *.log
-*.tmp
-*.swp
-*.swo
-# Editors
+
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
 # System files
 .DS_Store
 Thumbs.db
+
 # Compressed files
 *.zip
 *.gz
@@ -46,8 +58,4 @@ Thumbs.db
 *.Z
 *.lz
 *.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
