@@ -1,3 +1,17 @@
-(flask_app_12345.py and flask_app_tn063k7p.py are source code files, so no .gitignore rules needed)
-
-(empty - output nothing)
+```
+# Compiled and build artifacts
+*.js.map
+*.min.js
+*.bundle.js
+dist/
+build/
+# Dependencies
+node_modules/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
+```
