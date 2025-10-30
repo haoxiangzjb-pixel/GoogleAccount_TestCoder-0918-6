@@ -1,135 +1,50 @@
 ```
-# Environment and config files
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
+target/
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+node_modules/
+venv/
+.venv/
 .env
 .env.local
-*.env.*
+.env.*
 
-# Logs and temporary files
+# Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
-# Editors and IDEs
+# Editors
 .vscode/
 .idea/
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-venv/
-.venv/
-.env/
-.venv.bak/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.db
-*.sqlite
-*.sqlite3
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
-
-# Node.js
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-.pnp/
-.pnp.js
-
-# Rust (Cargo)
-target/
-Cargo.lock
-
-# Go
-*.o
-*.a
-*.so
-*.exe
-*.dll
-*.dylib
-*.test
-*.prof
-vendor/
-
-# Java
-*.class
-*.jar
-*.war
-*.ear
-*.zip
-target/
-build/
-.gradle/
-.gradle/
-!gradle.properties
-!gradlew
-!gradlew.bat
-
-# C/C++
-*.o
-*.a
-*.so
-*.so.*
-*.dll
-*.dylib
-*.exe
-*.out
-*.obj
-*.ilk
-*.pdb
-*.sln
-*.suo
-*.user
-*.userosscache
-*.sln.docstates
-*.vcxproj.filters
-
-# Build artifacts
-dist/
-build/
-*.min.js
-*.min.css
-coverage/
-htmlcov/
-*.egg-info/
-.eggs/
-.installed.cfg
-lib/
-lib64/
-*.manifest
-
-# OS generated files
+# System files
 .DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
 Thumbs.db
-desktop.ini
 
-# Testing
-.pytest_cache/
-.nyc_output
+# Coverage
 coverage/
-.coverage.*
 htmlcov/
+.coverage
 
 # Compressed files
 *.zip
-*.tar
 *.gz
+*.tar
 *.tgz
 *.bz2
 *.xz
@@ -150,6 +65,165 @@ htmlcov/
 *.tar.xz
 *.tar.zst
 
-# Random user data files
-user_data_*.json
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+.Python
+*.egg-info/
+.eggs/
+.mypy_cache/
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+
+# Node.js specific
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
+dist/
+build/
+.nyc_output
+coverage/
+.nyc_output/
+coverage/
+
+# Java specific
+*.class
+*.jar
+*.war
+*.ear
+*.tar
+target/
+.gradle/
+build/
+out/
+
+# C/C++ specific
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.out
+*.obj
+*.ilk
+*.pdb
+*.gch
+*.gcov
+*.plist
+*.sln
+*.vcxproj
+*.vcproj
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vcxproj.filters
+*.VC.db
+*.VC.VC.opendb
+
+# Go specific
+*.o
+*.a
+*.so
+*.exe
+*.test
+*.prof
+*.out
+vendor/
+
+# Rust specific
+target/
+*.so
+*.dylib
+*.dll
+Cargo.lock
+
+# Ruby specific
+*.gem
+*.rbc
+.bundle/
+.coverage
+ InstalledFiles
+gemfiles/
+lib/bundler/man/
+test/tmp/
+test/version_tmp/
+tmp/
+
+# Web specific
+*.css.map
+*.js.map
+*.min.js
+*.min.css
+
+# IDE specific
+.vscode/
+.idea/
+.project
+.classpath
+.settings/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Environment specific
+.env
+.env.local
+.env.*
+!.env.example
+!.env.sample
+!.env*.sample
+
+# Testing
+coverage/
+.junit
+.ijwb
+*.tmc
+*.tm_properties
+*.rbc
+*.pyc
+*.pyo
+*.pyd
+*.jar
+*.war
+*.ear
+*.tar
+*.zip
+*.gz
+*.bz2
+*.rar
+*.7z
+*.dmg
+*.iso
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.obj
+*.ilk
+*.pdb
+*.gch
+*.gcov
+*.plist
+*.sln
+*.vcxproj
+*.vcproj
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vcxproj.filters
+*.VC.db
+*.VC.VC.opendb
 ```
