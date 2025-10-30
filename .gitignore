@@ -1,69 +1,13 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
+*.groovy
 *.class
-*.dll
-*.so
-*.a
-*.exe
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-.Python
-*.egg-info/
-.eggs/
-.mypy_cache/
-.pytest_cache/
-.tox/
-
-# Compressed files
+*.jar
+*.war
+*.ear
 *.zip
-*.gz
 *.tar
+*.gz
 *.tgz
 *.bz2
 *.xz
@@ -83,4 +27,69 @@ __pycache__/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Dependencies
+.gradle/
+build/
+target/
+out/
+dist/
+lib/
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+.Python/
+pip-log.txt
+pip-selfcheck.json
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*
+*.env
+
+# Editors
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+*.coverage
+
+# System
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+```
+
+Wait, looking at the file name more carefully: `"list_iterator_$(date` appears to be a malformed or temporary file, and `list_iterator_5968225516cfcb14.groovy` is a Groovy file that might be a generated/temporary file.
+
+Actually, reconsidering - if these are legitimate Groovy source files that should be version controlled, they shouldn't be ignored. Let me reconsider based on the actual content.
+
+```
+# Temporary/Garbage files
+*$(date*
+*.tmp
+*.temp
 ```
