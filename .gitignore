@@ -1,8 +1,1 @@
-```r
-# R-specific ignores
-*.RData
-*.Rhistory
-.Rproj.user/
-.Rprofile
-.Renviron
-```
+(empty)
