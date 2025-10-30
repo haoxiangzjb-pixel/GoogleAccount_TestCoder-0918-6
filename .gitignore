@@ -1,5 +1,4 @@
 ```
-# GraphQL schema files are source code - not ignoring them
-# Kzmk77E1MqYeD9uE.graphql
-# schema.graphql
+# Compiled and build artifacts
+*.cr
 ```
