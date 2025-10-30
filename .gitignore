@@ -1,3 +1,3 @@
-(flask_app_12345.py and flask_app_tn063k7p.py are source code files, so no .gitignore rules needed)
-
-(empty - output nothing)
+```
+# SQL query files are source code - no ignores needed for this change list
+```
