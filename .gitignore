@@ -1,3 +1,5 @@
-(script_e921d0a412e059a1.ps1 is a PowerShell script file, which is a source code file, so it should not be added to .gitignore)
-
-(empty)
+```
+# Configuration files
+*.yml
+*.yaml
+```
