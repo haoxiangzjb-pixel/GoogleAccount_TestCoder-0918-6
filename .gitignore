@@ -1,3 +1,60 @@
-(script_714363.lua is a source code file, so it should not be added to .gitignore)
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.out
 
-Nothing to ignore.
+# Dependencies
+.venv/
+venv/
+env/
+pip-log.txt
+pip-selfcheck.json
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python specific
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.egg/
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.tox/
+.coverage/
+htmlcov/
+
+# Distribution
+dist/
+build/
+*.egg
+*.whl
+```
