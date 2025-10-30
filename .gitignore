@@ -1,13 +1,15 @@
-# Temporary or macro files
-*.vba
-
-# Log and temp files
-*.tmp
-*.log
-
-# Environment files
-.env.local
-
-# Editor files
-.vscode/
-.idea/
+```
+# Compiled files
+*.csproj.user
+*.userprefs
+*.suo
+*.user
+*.aps
+*.ncb
+*.obj
+*.exe
+*.dll
+*.pdb
+*.userosscache
+*userocs
+```
