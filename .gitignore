@@ -1,1 +1,45 @@
-Nothing should be ignored based on the provided file changes. The added file `get-user-info.ps1` is a PowerShell script file, which is a source code file that should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Configuration files
+*.conf
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+.env
+
+# Ruby
+*.gem
+*.rbc
+.bundle/
+Gemfile.lock
+.ruby-version
+.ruby-gemset
+vendor/bundle/
+.bundle/
+*.rake
+
+# Chef
+.kitchen/
+.chef/
+Berksfile.lock
+Policyfile.lock.json
+```
