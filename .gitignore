@@ -1,5 +1,1 @@
-```
-# Configuration files
-*.yml
-*.yaml
-```
+Nothing to ignore - the added file 'user_creation_recipe.rb' is a source code file that should be tracked in version control.
