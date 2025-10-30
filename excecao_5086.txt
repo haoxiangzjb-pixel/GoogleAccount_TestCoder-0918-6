@@ -1,0 +1,3 @@
+Exceção capturada: Esta é uma exceção de exemplo
+StackTrace:
+ExcecaoAleatoria.main(ExcecaoAleatoria.java:9)
