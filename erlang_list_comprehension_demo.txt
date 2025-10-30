@@ -1,0 +1,39 @@
+% Example of Erlang list comprehension syntax
+% To run this in Erlang, you would use:
+
+% 1. Start Erlang shell: erl
+% 2. Compile and run:
+%    1> c(erlang_list_comprehension).
+%    2> erlang_list_comprehension:main().
+
+% The Erlang code would look like this:
+
+-module(erlang_list_comprehension).
+-export([generate_sequence/0, save_to_random_file/0, main/0]).
+
+% Generate a sequence using list comprehension
+generate_sequence() ->
+    % Example: Generate squares of numbers from 1 to 10 using list comprehension
+    [X*X || X <- lists:seq(1, 10)].
+
+% Save the sequence to a file with a random name
+save_to_random_file() ->
+    Sequence = generate_sequence(),
+    RandomSuffix = integer_to_list(rand:uniform(1000000)),
+    FileName = "sequence_output_" ++ RandomSuffix ++ ".txt",
+    Content = io_lib:format("~p~n", [Sequence]),
+    ok = file:write_file(FileName, Content),
+    io:format("Sequence ~p saved to file: ~s~n", [Sequence, FileName]),
+    {FileName, Sequence}.
+
+% Main function to run the program
+main() ->
+    % Seed the random number generator
+    rand:seed(exs1024),
+    % Generate and save the sequence
+    save_to_random_file().
+
+% Erlang list comprehension examples:
+% [X || X <- [1,2,3,4,5]]                 % Returns: [1,2,3,4,5]
+% [X*X || X <- [1,2,3,4,5]]              % Returns: [1,4,9,16,25]
+% [X || X <- [1,2,3,4,5], X rem 2 =:= 0] % Returns: [2,4] (even numbers only)
