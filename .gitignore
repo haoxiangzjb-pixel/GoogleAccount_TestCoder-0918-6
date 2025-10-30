@@ -1,14 +1,1 @@
-```
-# Temp files
-*.tmp
-temp_*.txt
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
-*.log
-```
+Nothing should be ignored based on the provided file changes. The only file added is a Julia source file (.jl), which is a source code file and should not be ignored.
