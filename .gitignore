@@ -1,1 +1,1 @@
-(service-config.yaml is a config file, so no need to ignore)
+Nothing to output - the added file 'tail_recursive_factorial.ml' is a source code file (.ml extension) and should not be ignored. The change list contains only source files and no build artifacts, dependencies, or temp files.
