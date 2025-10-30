@@ -1,8 +1,30 @@
 ```
-# SQL query files (if they are auto-generated)
-*.sql
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.ali
 
-# If this is a generated query file, you might want to ignore it
-# Otherwise, remove this line if the SQL file is manually created
-insert_users_query_*.sql
+# Dependencies
+build/
+dist/
+target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
