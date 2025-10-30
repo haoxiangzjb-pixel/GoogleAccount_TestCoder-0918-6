@@ -1,31 +1,9 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
 # Temporary files
 *.tmp
 *.swp
+*.swo
 
-# Editors
-.vscode/
-.idea/
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Build artifacts
-dist/
-build/
-target/
+# Temp file from change list
+tmp.pI2Z98N6Bs.lua
 ```
