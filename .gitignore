@@ -1,29 +1,14 @@
-```gitignore
+```
 # Compiled and build artifacts
-*.pyc
-pycache/
-*.o
-*.obj
-dist/
-build/
-# Dependencies
-.venv/
-venv/
-node_modules/
+*.cr
+
 # Logs and temp files
-*.log
 *.tmp
+*.log
 *.swp
-*.swo
-*.log.*
+
 # Environment
 .env
 .env.local
-.env.*
-# Editors
-.vscode/
-.idea/
-# System files
-.DS_Store
-Thumbs.db
+*.env.*
 ```
