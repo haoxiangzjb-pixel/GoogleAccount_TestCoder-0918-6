@@ -1,13 +1,7 @@
-```python
+```
 # Compiled and build artifacts
 *.pyc
 __pycache__/
-
-# Dependencies
-.venv/
-venv/
-env/
-.conda/
 
 # Logs and temp files
 *.log
@@ -17,23 +11,27 @@ env/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Coverage and testing
+# Coverage
 .coverage
 coverage/
 htmlcov/
-.pytest_cache/
-.mypy_cache/
 
-# Distribution artifacts
-dist/
-build/
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
 *.egg-info/
+.eggs/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
