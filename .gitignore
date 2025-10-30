@@ -1,9 +1,72 @@
 ```
-# Temporary files
-*.tmp
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.pyc
+*.class
+*.dll
+*.so
+*.a
+*.exe
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+
+# Editors
+.vscode/
+.idea/
 *.swp
 *.swo
 
-# Temp file from change list
-tmp.pI2Z98N6Bs.lua
+# System files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
