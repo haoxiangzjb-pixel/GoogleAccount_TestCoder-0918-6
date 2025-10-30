@@ -1,5 +1,1 @@
-```
-# GraphQL schema files are source code - not ignoring them
-# Kzmk77E1MqYeD9uE.graphql
-# schema.graphql
-```
+Nothing needs to be added to .gitignore for this change list. The added file 'multi_line_plot.m' is a source code file that should be tracked in version control.
