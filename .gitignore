@@ -1,3 +1,21 @@
 ```
-# Configuration and source files only - no build artifacts or dependencies detected
+# Zig build artifacts
+zig-cache/
+*.o
+*.obj
+*.exe
+*.out
+
+# Dependencies
+.zig-cache/
+zig-*/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 ```
