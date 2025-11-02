@@ -1,3 +1,4 @@
 ```
-*.proto
+# Compiled and build artifacts
+*.r
 ```
