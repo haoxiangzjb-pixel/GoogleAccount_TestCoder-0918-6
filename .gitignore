@@ -1,27 +1,26 @@
 ```
-# Crystal build artifacts
-*.cr
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
 
-# Temp files
-*.tmp
-*.temp
+# Dependencies
+.venv/
+venv/
+node_modules/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Dependencies
-lib/
-deps/
-.crystal/
 ```
