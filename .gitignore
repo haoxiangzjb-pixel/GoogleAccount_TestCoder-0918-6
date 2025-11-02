@@ -1,1 +1,4 @@
-(edv8o52f1b.py is a source file, so no .gitignore rules needed)
+```
+# Configuration files
+config_*.xml
+```
