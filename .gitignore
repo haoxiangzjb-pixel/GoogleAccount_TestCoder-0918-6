@@ -1,4 +1,1 @@
-```
-__pycache__/
-*.pyc
-```
+Nothing needs to be added to .gitignore for this change list. The only file added is a Vue component file (.vue), which is source code and should not be ignored.
