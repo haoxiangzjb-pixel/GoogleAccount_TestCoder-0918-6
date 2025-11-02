@@ -1,7 +1,1 @@
-```
-# Temporary files
-*.tmp
-
-# Generated files
-*.json
-```
+Nothing should be ignored since only a source code file (.swift) was added.
