@@ -2,10 +2,14 @@
 # Compiled and build artifacts
 *.pyc
 __pycache__/
+*.o
+*.obj
+*.out
 
 # Dependencies
 .venv/
 venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -21,7 +25,52 @@ venv/
 .vscode/
 .idea/
 
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+
+# MyPy
+.mypy_cache/
+
+# Pytest
+.pytest_cache/
+
+# Distribution / packaging
+.Python
+*.so
+.libs
+.pyx
+.pyd
+
+# Jupyter
+.ipynb_checkpoints
+
 # OS generated files
 .DS_Store
 Thumbs.db
+ehthumbs.db
+Icon?
+.directory
+*.nfs
+```
+
+Wait, let me re-examine the input. The added files are:
+- `opencv_script.py` (Python source)
+- `opencv_script_no_display.py` (Python source) 
+- `sample_image.jpg` (image file)
+- `y4odfewlxp.py` (Python source)
+
+Only Python source files and an image file are being added. No build artifacts, dependencies, or temporary files are in the change list. Following rule #6, since this contains only source files (.py) and an image file (.jpg), I should output nothing.
+
+```python
+
 ```
