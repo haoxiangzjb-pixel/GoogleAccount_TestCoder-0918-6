@@ -1,13 +1,13 @@
 ```
 # Compiled and build artifacts
+*.ex
 *.pyc
 __pycache__/
 *.o
 *.obj
 
-# Dependencies
-.venv/
-venv/
+# Dependencies and packages
+*.deb
 
 # Logs and temp files
 *.log
