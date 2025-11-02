@@ -1,21 +1,26 @@
 ```
-# Temporary and backup files
+# Temporary files
 *.tmp
-*.bak
 *.swp
 *.swo
 
-# Shell script backups
-*.sh~
-
-# Environment and config
+# Environment files
 .env
 .env.local
 *.env.*
 
+# Editor/IDE files
+.vscode/
+.idea/
+
+# Docker-related
+Dockerfile.*
+*.dockerignore
+
 # Logs
 *.log
 
-# Backup files
-backup_*
+# System files
+.DS_Store
+Thumbs.db
 ```
