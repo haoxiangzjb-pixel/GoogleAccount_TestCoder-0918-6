@@ -1,13 +1,4 @@
 ```
-# Script backup files
-*.sh.bak
-*.sh~
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Logs
-*.log
+# Compiled and build artifacts
+*.cs
 ```
