@@ -1,29 +1,10 @@
 ```
 # Dependencies
-venv/
-.venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+node_modules/
 
-# Environment
-.env
-.env.local
-*.env.*
+# Temp files
+.temp_test_name
 
-# Logs
-*.log
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Build artifacts
-build/
-dist/
-*.egg-info/
+# Package lock file
+package-lock.json
 ```
