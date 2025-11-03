@@ -1,1 +1,25 @@
-Nothing should be ignored based on the provided file changes. The only added file is a source code file (HelloScala.scala) which should not be ignored.
+```
+# System files
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# PowerShell session files
+*.ps1
+```
