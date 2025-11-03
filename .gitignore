@@ -1,6 +1,1 @@
-```
-# GraphQL schema files are source code - don't ignore them
-# The added .graphql files appear to be source/schema files
-# No build artifacts, dependencies, or temp files detected in changes
-# Output remains empty as only source files are present
-```
+Nothing should be ignored based on the provided file changes. The added file '20b52011031aeb96.go' is a source code file and should not be added to .gitignore.
