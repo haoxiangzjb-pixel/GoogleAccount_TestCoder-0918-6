@@ -1,5 +1,1 @@
-(server_hello.go is a source file, and there are no build artifacts, dependencies, or temporary files in the changes)
-
-```go
-
-```
+Nothing needs to be added to .gitignore for this change list, as it only contains a source file (UserLogin.vue) without any build artifacts, dependencies, or temporary files.
