@@ -1,17 +1,24 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Zig build artifacts
+zig-cache/
+zig-out/
+*.zig-cache
 
-# Executables
-max_finder
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
 *.swp
 
-# Output files
-*.txt
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swo
+*.swp
 ```
