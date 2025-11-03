@@ -1,1 +1,8 @@
-(empty)
+```
+# Temporary files
+*.tmp
+*.temp
+
+# Running services files
+running_services_*.txt
+```
