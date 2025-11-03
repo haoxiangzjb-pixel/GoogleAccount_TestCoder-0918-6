@@ -1,5 +1,18 @@
 ```
-# SQL query files - assuming this is a data/config file
-# No build artifacts, dependencies, or temp files detected
-# Output remains empty as only source/config files are present
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
+ebin/
+_build/
+# Dependencies
+deps/
+_rebar/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
 ```
