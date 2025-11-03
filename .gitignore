@@ -1,26 +1,23 @@
 ```
-# Ruby specific ignores
-*.rbx
-*.rbc
-*.so
-*.o
-*.pyc
-*.pyo
-*.pyd
-*.class
-*.jar
-*.war
-*.ear
-*.dll
-*.so
-*.dylib
-*.exe
-*.out
-
-# Temp files
+# Temporary/Generated files
+*.yaml
 *.tmp
-*.temp
+
+# Environment and config
+.env
+.env.local
+*.env.*
+
+# Logs
 *.log
+
+# Backup files
+*.bak
+*.backup
+
+# OS generated files
+.DS_Store
+Thumbs.db
 
 # Editor/IDE files
 .vscode/
@@ -28,38 +25,40 @@
 *.swp
 *.swo
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Cache directories
+# Dependencies (if any)
+node_modules/
+venv/
+.venv/
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Build artifacts
+*.egg-info/
 dist/
 build/
 target/
-*.class
-*.jar
-*.war
-*.ear
-*.dll
-*.so
-*.dylib
-*.exe
-*.out
-*.o
-*.obj
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
-# Package managers
-node_modules/
-vendor/bundle/
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
