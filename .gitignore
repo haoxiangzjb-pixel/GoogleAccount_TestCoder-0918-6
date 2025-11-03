@@ -1,43 +1,24 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
-
-# Virtual environments
-venv/
-.venv/
-env/
-
-# Testing
-.pytest_cache/
-.coverage
-coverage/
-
-# Logs
+# Compiled and build artifacts
+*.o
+*.obj
+*.hi
+*.dyn_o
+*.dyn_hi
+dist/
+build/
+# Dependencies
+.cabal-sandbox/
+cabal-dev/
+dist-newstyle/
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
 *.swp
-*~
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
 # System files
 .DS_Store
 Thumbs.db
-
-# Build artifacts
-dist/
-build/
-*.egg-info/
 ```
