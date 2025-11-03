@@ -1,14 +1,16 @@
 ```
 # Compiled and build artifacts
-*.beam
 *.o
 *.obj
-ebin/
-_build/
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-rebar3/
-erl_crash.dump
+target/
+Cargo.lock
 
 # Logs and temp files
 *.log
