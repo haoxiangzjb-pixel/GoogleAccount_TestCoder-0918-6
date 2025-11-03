@@ -1,5 +1,41 @@
-(book.xml is a source/config file, so no ignores needed)
+```
+# TypeScript/JavaScript build artifacts
+*.tsbuildinfo
+*.js.map
+*.ts.map
 
-```text
+# Dependencies
+node_modules/
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage and test reports
+coverage/
+htmlcov/
+*.coverage
+.nyc_output/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Build outputs
+dist/
+build/
+target/
+out/
 ```
