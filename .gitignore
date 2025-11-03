@@ -1,18 +1,34 @@
-```bash
+```
 # Compiled and build artifacts
-*.sh.swp
-*.sh~
+*.o
+*.obj
+*.ali
+*.o.1
+*.ali.1
+
+# Dependencies
+*.lib
+*.a
+*.so
+*.dll
 
 # Logs and temp files
 *.log
 *.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
+*.swp
+*.bak
 
 # Editors
 .vscode/
 .idea/
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+
+# Distribution artifacts
+dist/
+build/
+*.egg-info/
 ```
