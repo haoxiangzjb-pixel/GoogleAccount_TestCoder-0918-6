@@ -1,34 +1,4 @@
 ```
-# Compiled files
-*.m~
-*.oct
-*.o
-*.obj
-
-# MATLAB/Octave specific
-*.fig
-*.mat
-*.mex*
-*.mum
-*.p
-*.prj
-*.scc
-*.slx
-*.xvc
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
+# Protocol buffer files
+*.proto
 ```
