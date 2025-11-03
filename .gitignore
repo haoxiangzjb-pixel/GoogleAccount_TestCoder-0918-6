@@ -1,10 +1,1 @@
-```
-#Compiled and build artifacts
-*.bas
-#Logs and temp files
-*.tmp
-*.swp
-#Editors
-.vscode/
-.idea/
-```
+(service-config-1.yaml is a config file, so no need to ignore)
