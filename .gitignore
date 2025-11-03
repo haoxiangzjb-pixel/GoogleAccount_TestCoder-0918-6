@@ -1,26 +1,10 @@
 ```
-# Temporary files
-*.tmp
-*.swp
-*.swo
+# Compressed files
+*.tar.gz
 
-# Environment files
-.env
-.env.local
-*.env.*
+# Data files
+*.dat
 
-# Editor/IDE files
-.vscode/
-.idea/
-
-# Docker-related
-Dockerfile.*
-*.dockerignore
-
-# Logs
-*.log
-
-# System files
-.DS_Store
-Thumbs.db
+# Julia environment
+julia-*/
 ```
