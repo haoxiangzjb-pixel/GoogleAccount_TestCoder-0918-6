@@ -1,10 +1,4 @@
 ```
-# Dependencies
-node_modules/
-
-# Temp files
-.temp_test_name
-
-# Package lock file
-package-lock.json
+# Compiled and build artifacts
+*.adb
 ```
