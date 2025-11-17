@@ -1,0 +1,5 @@
+```
+# Temporary files
+*.pp
+temp_*.pp
+```
