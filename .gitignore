@@ -1,5 +1,1 @@
-```
-# Temporary files
-*.pp
-temp_*.pp
-```
+Nothing to output - the added files are Ruby source files (.rb) which should not be ignored.
