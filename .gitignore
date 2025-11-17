@@ -1,29 +1,8 @@
 ```
-# Compiled files
-*.class
+# Dependency directories
+zig-linux-x86_64-0.13.0/
 
-# Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# Compressed files
+*.tar.xz
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Build artifacts
-build/
-dist/
-target/
 ```
