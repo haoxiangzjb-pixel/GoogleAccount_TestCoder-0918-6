@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list. The file 'Rfpf2RGK0A.jsx' is a source code file that should be tracked in version control.
+Nothing needs to be added to .gitignore since only a single R source file was added without any build artifacts, dependencies, or temporary files.
