@@ -1,1 +1,20 @@
-Nothing needs to be added to .gitignore for this change list. The only file added is 'salvar_array_vba.bas' which appears to be a source code file (.bas extension is typically used for VBA/BASIC source files) and should not be ignored according to rule #7.
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+lib/
+deps/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
