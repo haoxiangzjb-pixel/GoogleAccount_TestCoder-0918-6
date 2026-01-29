@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list. The file 'Rfpf2RGK0A.jsx' is a source code file that should be tracked in version control.
+Nothing needs to be added to .gitignore for this change list. The only file added is a Ruby source file (.rb), which should not be ignored. There are no build artifacts, dependencies, or temporary files in the changes.
