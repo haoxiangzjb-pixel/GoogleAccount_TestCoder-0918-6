@@ -1,1 +1,12 @@
-Nothing should be ignored since only source code files (.adb and .ads) were added without any build artifacts, dependencies, or temporary files.
+# Configuration and temp files
+*.pp
+*.pp.*
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
