@@ -1,0 +1,32 @@
+# Makefile for C++ Project
+
+CXX = g++
+CXXFLAGS = -std=c++17 -Wall -Wextra -O2
+
+# Source files
+SRCS = $(wildcard src/*.cpp)
+OBJS = $(SRCS:.cpp=.o)
+
+# Executable name
+TARGET = main
+
+# Default target
+all: $(TARGET)
+
+# Build the executable
+$(TARGET): $(OBJS)
+	$(CXX) $(CXXFLAGS) -o $@ $^
+
+# Compile source files
+src/%.o: src/%.cpp
+	$(CXX) $(CXXFLAGS) -c -o $@ $<
+
+# Test target
+test: $(TARGET)
+	./$(TARGET)
+
+# Clean target
+clean:
+	rm -f $(OBJS) $(TARGET)
+
+.PHONY: all test clean
