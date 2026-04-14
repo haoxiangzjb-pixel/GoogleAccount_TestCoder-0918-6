@@ -1,8 +1,7 @@
 ```
-# Dependency directories
-zig-linux-x86_64-0.13.0/
-
-# Compressed files
-*.tar.xz
-
+# Compiled and binary files
+*.o
+*.obj
+*.out
+sort_test
 ```
