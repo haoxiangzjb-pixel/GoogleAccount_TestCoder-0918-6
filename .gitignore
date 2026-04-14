@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The only added file is `lambda_function_success.py`, which is a source code file and should not be ignored.
+Nothing needs to be added to .gitignore since the only change is adding a TypeScript source file (.ts) which should not be ignored.
