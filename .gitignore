@@ -1,3 +1,45 @@
-Nothing should be ignored in this case, as the only change is adding a Scala source file (.scala), which is a source code file that should be tracked by git. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.smap
+*.sib
+*.sib~
+*.sil
+*.sil~
+*.bc
+*.o
+*.a
+*.dylib
+*.so
+*.framework
 
-(empty output)
+# Dependencies
+Packages/
+.build/
+DerivedData/
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.playground/
+xcuserdata/
+*.xcuserstate
+project.xcworkspace/
+xcshareddata/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
