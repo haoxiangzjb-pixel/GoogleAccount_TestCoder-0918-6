@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The only added file is `imprimir_mensaje.adb` which appears to be a source code file (.adb extension is typically used for Ada source files), and there are no build artifacts, dependencies, or temporary files in the changes.
+(empty)
