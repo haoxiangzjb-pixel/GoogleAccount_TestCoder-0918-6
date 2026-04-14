@@ -1,1 +1,21 @@
-*.thrift
+```
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Docker-related (if applicable)
+dockerfile_*.txt
+```
