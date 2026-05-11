@@ -1,0 +1,1 @@
+-- Actualizar el salario de un empleado por su ID\nUPDATE empleados\nSET salario = 50000.00\nWHERE id_empleado = 123;
