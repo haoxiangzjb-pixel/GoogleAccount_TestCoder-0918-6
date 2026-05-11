@@ -1,1 +1,17 @@
-Nothing needs to be added to .gitignore since only a Python source file (.py) was added and no build artifacts, dependencies, or temporary files were included in the changes.
+```
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.ENV
+.ENV.local
+
+# Lambda functions specific
+.lambda/
+.lambda/**
+```
