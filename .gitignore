@@ -1,1 +1,30 @@
-Nothing needs to be added to .gitignore for this change list. The only file added is 'salvar_array_vba.bas' which appears to be a source code file (.bas extension is typically used for VBA/BASIC source files) and should not be ignored according to rule #7.
+```
+# Temporary TeX files
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+
+# TeX build directories
+_build/
+build/
+
+# Additional TeX-related temporary files
+*.out
+*.synctex(busy)
+*~
+
+# Preserve any existing rules
+```
