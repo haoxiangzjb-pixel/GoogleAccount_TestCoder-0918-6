@@ -1,16 +1,29 @@
 ```
 # Compiled and build artifacts
-*.css.map
-*.min.css
-*.bundle.css
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.exs~
+
+# Dependencies
+.deps/
+elixir_ls/
+
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
+*.swp
+
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
+
 # Editors
 .vscode/
 .idea/
+
+# Resultados temporales
+resultado_*.txt
 ```
