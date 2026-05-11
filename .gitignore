@@ -1,1 +1,33 @@
-Nothing should be ignored based on the provided file changes. The only added file is `imprimir_mensaje.adb` which appears to be a source code file (.adb extension is typically used for Ada source files), and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Test files (if they follow pattern)
+*.pyc
+test_*.py
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Build artifacts
+dist/
+build/
+target/
+```
