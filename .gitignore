@@ -1,1 +1,11 @@
-Nothing should be ignored since only a single Julia source file (`matrix_op_042c274c.jl`) was added, which is a source code file and not a build artifact, dependency, or temporary file.
+```
+# Ruby compiled files
+*.rb~
+
+# Temporary files
+*.tmp
+*.swp
+
+# Logs
+*.log
+```
