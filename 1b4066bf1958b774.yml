@@ -1,0 +1,11 @@
+---
+- name: Restart a service
+  hosts: all
+  become: true
+  vars:
+    service_name: ""
+  tasks:
+    - name: Restart the specified service
+      ansible.builtin.service:
+        name: "{{ service_name }}"
+        state: restarted
