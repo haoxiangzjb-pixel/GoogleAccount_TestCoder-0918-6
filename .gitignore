@@ -1,23 +1,12 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.bas
-# Dependencies
-.venv/
-venv/
-node_modules/
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Environment
+# Configuration files
+*.ini
+
+# Environment and temporary files
 .env
 .env.local
-.env.*
-# Editors
-.vscode/
-.idea/
+*.tmp
+
+# Logs
+*.log
 ```
