@@ -1,7 +1,23 @@
-Since there are no added, deleted, or modified files that require ignoring (the only change is to the .gitignore file itself), and the current .gitignore content is not provided in the input, no specific ignore rules need to be added.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-However, since the current .gitignore file is being modified but no content is provided for it, I'll output an empty .gitignore as no specific patterns are evident from the file changes.
+# Dependencies
+vendor/
 
-```gitignore
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
