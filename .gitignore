@@ -1,16 +1,3 @@
-```
-# Compiled and build artifacts
-*.css.map
-*.min.css
-*.bundle.css
-# Logs and temp files
-*.tmp
-*.log
-# Environment
-.env
-.env.local
-.env.*
-# Editors
-.vscode/
-.idea/
-```
+Since there are no added, deleted, or modified files listed in the input (all arrays are empty), and only the `.gitignore` file itself is mentioned as modified but with no content provided, there are no files that need to be ignored based on the change list.
+
+(empty)
