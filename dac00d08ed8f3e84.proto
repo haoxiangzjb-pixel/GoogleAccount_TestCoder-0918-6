@@ -1,0 +1,27 @@
+syntax = "proto3";
+
+package example;
+
+// Definição do serviço gRPC
+service GreeterService {
+  // RPC para saudação simples
+  rpc SayHello (HelloRequest) returns (HelloResponse);
+  
+  // RPC para saudação com streaming de servidor
+  rpc SayHelloStream (HelloRequest) returns (stream HelloResponse);
+  
+  // RPC com streaming bidirecional
+  rpc SayHelloBidi (stream HelloRequest) returns (stream HelloResponse);
+}
+
+// Mensagem de requisição
+message HelloRequest {
+  string name = 1;
+  int32 age = 2;
+}
+
+// Mensagem de resposta
+message HelloResponse {
+  string message = 1;
+  string greeting = 2;
+}
