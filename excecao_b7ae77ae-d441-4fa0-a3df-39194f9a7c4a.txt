@@ -1,0 +1,11 @@
+=== Relatório da Exceção ===
+Arquivo gerado: excecao_b7ae77ae-d441-4fa0-a3df-39194f9a7c4a.txt
+Data/Hora: Mon May 11 12:58:14 UTC 2026
+
+Tipo da Exceção: java.lang.IllegalArgumentException
+Mensagem: Esta é uma exceção de exemplo para demonstração
+
+=== Stack Trace ===
+java.lang.IllegalArgumentException: Esta é uma exceção de exemplo para demonstração
+	at ExcecaoEmArquivo.lancarExcecao(ExcecaoEmArquivo.java:20)
+	at ExcecaoEmArquivo.main(ExcecaoEmArquivo.java:11)
