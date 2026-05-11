@@ -1,4 +1,1 @@
-```
-# Terraform files
-*.tf
-```
+Nothing needs to be added to the .gitignore file based on the provided changes. The only file added is a Python source file (`django_view.py`), which should not be ignored. Since there are no build artifacts, dependencies, temporary files, or other ignorable items in the change list, the .gitignore file remains empty.
