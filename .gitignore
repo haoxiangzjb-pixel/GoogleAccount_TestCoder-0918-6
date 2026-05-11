@@ -1,4 +1,5 @@
-```
-# Terraform files
-*.tf
+Since there are no added, deleted, or modified files that match the criteria for being ignored (no compiled files, dependency directories, editor files, etc.), and the only change is to the .gitignore file itself with no relevant content provided, the output is empty.
+
+```text
+
 ```
