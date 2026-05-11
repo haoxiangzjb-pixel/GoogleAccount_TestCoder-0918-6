@@ -1,17 +1,14 @@
 ```
 # Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sib~
-*.bc
+*.pyc
+__pycache__/
 *.o
 *.obj
 
 # Dependencies
-Packages/
-.build/
-.derivedData/
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -26,10 +23,24 @@ Packages/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Build and distribution
-build/
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
 dist/
+build/
+target/
+*.out
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Cache directories
+.mypy_cache/
+.pytest_cache/
+.gradle/
 ```
