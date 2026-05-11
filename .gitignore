@@ -1,4 +1,4 @@
-# Perl-specific ignores
-*.pl~
-*.plx~
-perl-*/
+```
+# HTML menu files (generated)
+menu_*.html
+```
