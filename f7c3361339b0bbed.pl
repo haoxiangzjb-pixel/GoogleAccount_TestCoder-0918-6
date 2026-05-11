@@ -1,0 +1,10 @@
+ciudad(madrid, espana).
+ciudad(barcelona, espana).
+ciudad(paris, francia).
+ciudad(lyon, francia).
+ciudad(berlin, alemania).
+ciudad(munich, alemania).
+ciudad(roma, italia).
+ciudad(milan, italia).
+ciudad(londres, reino_unido).
+ciudad(manchester, reino_unido).
