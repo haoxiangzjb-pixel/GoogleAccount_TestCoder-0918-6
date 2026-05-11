@@ -1,12 +1,7 @@
-```gitignore
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+Since there are no added, deleted, or modified files that require ignoring (the only change is to the .gitignore file itself), and the current .gitignore content is not provided in the input, no specific ignore rules need to be added.
 
-# Environment
-.env
-.env.local
-*.env.*
+However, since the current .gitignore file is being modified but no content is provided for it, I'll output an empty .gitignore as no specific patterns are evident from the file changes.
+
+```gitignore
+
 ```
